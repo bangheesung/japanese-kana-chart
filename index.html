@@ -82,6 +82,7 @@
   #v-detail, .study { font-size: .9rem; }
   section { padding: 28px 0 8px; scroll-margin-top: var(--barh, 90px); }
   .intro { padding-top: 24px; color: var(--ink-2); max-width: 48em; }
+  .intro.sub { padding-top: 6px; }
   .lead { margin: 4px 0 12px; color: var(--ink-2); max-width: 48em; }
   .split { display: grid; gap: 16px; align-items: start; }
   .stack { display: grid; gap: 14px; min-width: 0; }
@@ -186,6 +187,13 @@
   .find select { flex: 0 1 230px; }
   .find input { flex: 0 1 280px; }
   .study { padding-bottom: 24px; }
+  .part { padding-top: 16px; }
+  .part + div > .intro { padding-top: 12px; }
+  .part + .bs + .kg > .intro { padding-top: 12px; }
+  .part a { display: inline-block; font-weight: 700; line-height: 1; color: var(--ink); text-decoration: none; background: var(--sheet); border: 1px solid var(--ink-2); border-radius: 8px; padding: 10px 16px; }
+  .part a[aria-current] { background: var(--ink); border-color: var(--ink); color: #fff; }
+  body:not(.keigo) .kg, .keigo .bs { display: none; }
+  .note table + ul, .note .scroll + ul { margin-top: 12px; }
   .study section { padding-top: 22px; }
   .study a { color: #1d5cc0; }
   .study h2 { font-size: 1.1rem; }
@@ -194,7 +202,8 @@
   .scroll { overflow-x: auto; }
   .scroll table { min-width: 520px; }
 
-  .w, .s { appearance: none; font: inherit; color: inherit; text-align: left; background: var(--sheet); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; min-width: 0; }
+  .w, .s { appearance: none; font: inherit; color: inherit; text-align: left; cursor: pointer; min-width: 0; }
+  .w, .sc { background: var(--sheet); border: 1px solid var(--line); border-radius: 8px; min-width: 0; }
   /* 카드 안의 모든 크기는 em이라 --z 하나로 글자와 카드가 같은 비율로 변한다 */
   #v-words { --z: 1; touch-action: pan-y; overflow-anchor: none; }
   .wgrid { display: grid; gap: calc(7px * var(--z)); margin-top: 8px; grid-template-columns: repeat(var(--cols, 1), minmax(0, 1fr)); grid-auto-flow: dense; }
@@ -212,31 +221,38 @@
   .sgrid2, .sents { display: grid; gap: 10px; align-content: start; }
   .sgrid2 { margin-top: 8px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sents.cols { margin-top: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
-  .s { padding: 10px 14px 11px; display: flex; flex-direction: column; }
-  .s > span { display: block; }
-  .toks { display: flex !important; flex-wrap: wrap; align-items: flex-end; gap: 6px 5px; }
+  /* 문장 카드는 위(일본어)와 아래(뜻·발음) 구역의 크기를 --za, --zb로 따로 바꾼다 */
+  .sc { display: flex; flex-direction: column; touch-action: pan-y; }
+  .s { flex: 1; width: 100%; background: none; border: 0; border-radius: 8px; padding: 10px 14px 11px; display: flex; flex-direction: column; touch-action: pan-y; }
+  .s > span, .zb > span { display: block; }
+  .za { font-size: calc(1rem * var(--za, 1)); }
+  .zb { font-size: calc(1rem * var(--zb, 1)); margin-top: 7px; }
+  :is(.za, .zb).on { outline: 2px dashed var(--ink-2); outline-offset: 3px; border-radius: 3px; }
+  .keep { appearance: none; align-self: flex-end; margin: 0 8px 8px; font: 700 .72rem/1 var(--text); color: var(--ink-2); background: none; border: 1px solid #b3bfcd; border-radius: 6px; padding: 7px 9px; cursor: pointer; }
+  .keep[aria-pressed="true"] { background: var(--marker); border-color: var(--marker); color: var(--ink); }
+  .toks { display: flex !important; flex-wrap: wrap; align-items: flex-end; gap: .38em .32em; }
   .tok { display: inline-flex; flex-direction: column; align-items: center; text-align: center; line-height: 1.35; }
-  .tok .tr { font: .72rem/1.3 var(--kana); color: var(--ink-2); min-height: 1.3em; }
-  .tok .tj { font: 1.2rem/1.5 var(--kana); padding: 0 5px; border-radius: 5px 5px 0 0; background: var(--rb); border-bottom: 3px solid var(--rc); white-space: nowrap; }
-  .tok .pr { font-size: .74rem; margin-top: 2px; }
-  .tok .mn { font-size: .74rem; font-weight: 700; color: var(--rc); }
-  .sep { align-self: center; font: 1.2rem/1 var(--kana); }
+  .tok .tr { font: .72em/1.3 var(--kana); color: var(--ink-2); min-height: 1.3em; }
+  .tok .tj { font: 1.2em/1.5 var(--kana); padding: 0 .26em; border-radius: .26em .26em 0 0; background: var(--rb); border-bottom: .16em solid var(--rc); white-space: nowrap; }
+  .tok .pr { font-size: .74em; margin-top: 2px; }
+  .tok .mn { font-size: .74em; font-weight: 700; color: var(--rc); }
+  .sep { align-self: center; font: 1.2em/1 var(--kana); }
   .r-n { --rc: #1d5cc0; --rb: #eaf1fd; }
   .r-p { --rc: #b84500; --rb: #ffeadb; }
   .r-v { --rc: #177245; --rb: #e4f4ea; }
   .r-a { --rc: #7638a8; --rb: #f3eafa; }
   .r-e { --rc: #4b5a6e; --rb: #edf0f4; }
   .r-x { --rc: #806000; --rb: #faf3d9; }
-  .s .ko { margin-top: 7px; font-size: .95rem; font-weight: 700; line-height: 1.5; }
-  .s .ro { font-size: .8rem; font-weight: 400; line-height: 1.45; color: var(--ink-2); }
-  .s .tip { margin-top: 5px; padding-top: 5px; border-top: 1px dotted #b3bfcd; font-size: .84rem; line-height: 1.55; color: var(--ink-2); }
+  .s .ko { font-size: .95em; font-weight: 700; line-height: 1.5; }
+  .s .ro { font-size: .8em; font-weight: 400; line-height: 1.45; color: var(--ink-2); }
+  .s .tip { margin-top: 5px; padding-top: 5px; border-top: 1px dotted #b3bfcd; font-size: .84em; line-height: 1.55; color: var(--ink-2); }
   .legend { display: flex; flex-wrap: wrap; gap: 5px 8px; margin-top: 8px; }
   .legend span { font-size: .8rem; line-height: 1.5; padding: 0 8px; background: var(--rb); border-bottom: 3px solid var(--rc); border-radius: 5px 5px 0 0; }
   .jw { white-space: nowrap; }
   .jw ruby { font-size: 1.12em; font-family: var(--kana); }
   .jw rt { font-size: .6em; color: var(--ink-2); }
   .jw .pr { font-size: .8em; color: var(--ink-2); margin-left: 3px; }
-  @media (hover: hover) { .w:hover, .s:hover { border-color: var(--ink-2); } }
+  @media (hover: hover) { .w:hover, .sc:hover { border-color: var(--ink-2); } }
 
   .hide-pron :is(.w, .s):not(.open) .pr, .hide-pron .jw .pr,
   .hide-mean :is(.w, .s):not(.open) :is(.mn, .ko, .tip, .nt),
@@ -306,7 +322,7 @@
     .study td .jw { display: inline-block; vertical-align: bottom; }
     .study td .jw .pr { display: block; margin: 0; line-height: 1.3; }
     .s { padding: 9px 10px; }
-    .tok .tj { font-size: 1.1rem; }
+    .tok .tj { font-size: 1.1em; }
     .cell { padding: 3px 1px 4px; }
     .hint { height: 1rem; line-height: 1rem; font-size: .7rem; }
     .board.c5 { grid-template-columns: 44px repeat(5, minmax(0, 1fr)); }
@@ -578,9 +594,9 @@
         <table>
           <tr><th>뒤에 오는 소리</th><th>받침</th><th>예</th></tr>
           <tr><td>m, b, p</td><td>ㅁ</td><td><span class="jp" lang="ja">さんぽ</span> sanpo 삼포, 산책</td></tr>
-          <tr><td>t, d, n, r, z</td><td>ㄴ</td><td><span class="jp" lang="ja">みんな</span> minna 민나, 모두</td></tr>
+          <tr><td>t, d, n, r, z, s</td><td>ㄴ</td><td><span class="jp" lang="ja">みんな</span> minna 민나, 모두</td></tr>
           <tr><td>k, g</td><td>ㅇ</td><td><span class="jp" lang="ja">りんご</span> ringo 링고, 사과</td></tr>
-          <tr><td>단어 끝, 모음, s, h, y, w</td><td>ㄴ과 ㅇ 사이</td><td><span class="jp" lang="ja">ほん</span> hon 홍, 책</td></tr>
+          <tr><td>단어 끝, 모음, h, y, w</td><td>ㅇ에 가까움</td><td><span class="jp" lang="ja">ほんや</span> hon'ya 홍야, 서점<br><span class="jp" lang="ja">こんばんは</span> konbanwa 콤방와, 저녁 인사</td></tr>
         </table>
       </div>
       <div class="note">
@@ -698,12 +714,15 @@
 <!-- ================= 문장 ================= -->
 <div id="v-sents" class="wrap study">
   <p class="intro">일본어는 띄어쓰기가 없어서 <b>한 단어를 한 칸</b>으로 나눴어요. 칸마다 위에서부터 한자 읽는 법, 일본어, 한글 발음, 뜻이에요. 실제로는 전부 붙여 써요.</p>
+  <p class="intro sub">카드의 <b>위쪽(일본어)</b>이나 <b>아래쪽(뜻·발음)</b>에 두 손가락을 대고 오므리거나 벌리면 그 부분만 크기가 바뀌어요. PC에서는 Ctrl을 누른 채 마우스 휠을 돌리세요. 크기를 바꾼 카드에 생기는 ‘비율 저장’을 켜면 다음에도 그 크기로 보이고, 끄면 원래 크기로 돌아가요.</p>
   <p class="legend"></p>
   <div id="t-sents"></div>
 </div>
 
 <!-- ================= 문법 ================= -->
 <div id="v-grammar" class="wrap study">
+<p class="part"><a href="#keigo">경어</a></p>
+<div class="bs">
 <p class="intro">여행에서 바로 쓰는 문법만 모았어요. 한국어와 닮은 점이 많아서 <b>다른 부분만</b> 집중하면 돼요. 예문을 누르면 소리가 나고, 더 많은 예문은 <a href="#g-order">문장 탭의 ‘문법 이해용’</a>에 있어요.</p>
 
 <section id="k-order" data-name="1. 어순">
@@ -1059,6 +1078,217 @@
   </div>
 </section>
 </div>
+<div class="kg">
+<p class="intro">일본어 경어는 층이 나뉘어 있어서 복잡해 보이지만, 여행자가 <b>직접 말할 것은 {です}와 {ます}뿐</b>이에요. 나머지는 가게와 호텔에서 알아듣기만 하면 돼요.</p>
+
+<section id="h-map" data-name="1. 경어 종류">
+  <h2>1. 경어 종류 한눈에</h2>
+  <p class="lead">한국어의 ‘-요/-습니다’는 정중어, ‘-시-, 드시다’는 존경어, ‘드리다, 뵙다’는 겸양어에 해당해요.</p>
+  <div class="note"><div class="scroll"><table>
+    <tr><th>종류</th><th>하는 일</th><th>‘먹다’로 보면</th><th>한국어 느낌</th></tr>
+    <tr><td><b>반말</b> (보통체)</td><td>높이지 않음</td><td>{食べる/たべる}</td><td>먹어</td></tr>
+    <tr><td><b>정중어</b> <span lang="ja">丁寧語</span></td><td><b>듣는 사람</b>에게 공손</td><td>{食べます/たべます}</td><td>먹어요, 먹습니다</td></tr>
+    <tr><td><b>존경어</b> <span lang="ja">尊敬語</span></td><td><b>상대의 행동</b>을 높임</td><td>{召し上がります/めしあがります}</td><td>드십니다</td></tr>
+    <tr><td><b>겸양어</b> <span lang="ja">謙譲語</span></td><td><b>내 행동</b>을 낮춤</td><td>{いただきます}</td><td>(제가) 먹겠습니다</td></tr>
+    <tr><td><b>미화어</b> <span lang="ja">美化語</span></td><td>단어를 곱게 꾸밈</td><td>{お水/おみず}, {ご飯/ごはん}</td><td>딱 맞는 말 없음</td></tr>
+  </table></div>
+  <ul>
+    <li><b>해요체와 합쇼체의 구분이 없어요.</b> {です}와 {ます}가 둘 다 맡아요.</li>
+    <li><b>‘극존칭’이라는 등급은 따로 없어요.</b> 존경어와 겸양어가 그 역할을 해요. {です}보다 더 정중한 {でございます}도 있는데, 주로 점원과 안내 방송이 써요.</li>
+    <li>일본 정부의 2007년 경어 지침은 겸양어를 둘로 나눠 모두 다섯 종류로 봐요. 처음에는 하나로 묶어 외워도 충분해요.</li>
+  </ul></div>
+</section>
+
+<section id="h-time" data-name="2. ございます와 ございました">
+  <h2>2. ありがとうございます와 ございました의 차이</h2>
+  <p class="lead">공손한 정도는 같고 <b>시제</b>만 달라요. {ます}는 지금, {ました}는 끝난 일이에요.</p>
+  <div class="grid2">
+    <div class="note"><table>
+      <tr><th>말</th><th>언제</th></tr>
+      <tr><td>{ありがとう}</td><td>친구에게 (반말)</td></tr>
+      <tr><td>{ありがとうございます/ありがとう_ございます}</td><td>지금 막 도움을 받았을 때. 물건을 건네받는 순간</td></tr>
+      <tr><td>{ありがとうございました/ありがとう_ございました}</td><td>일이 다 끝났을 때. 가게를 나설 때, 안내를 다 받고 헤어질 때</td></tr>
+    </table>
+    <p>헷갈리면 {ございます}를 쓰세요. 대부분의 상황에서 자연스러워요.</p></div>
+    <div class="note">
+      <h3>같은 규칙으로 바뀌는 말</h3>
+      <table>
+        <tr><th>지금</th><th>끝난 일</th></tr>
+        <tr><td>{すみません} 죄송해요</td><td>{すみませんでした} 죄송했어요</td></tr>
+        <tr><td>{お疲れ様です/おつかれさまです} 수고 많으세요</td><td>{お疲れ様でした/おつかれさまでした} 수고하셨어요</td></tr>
+        <tr><td>{お世話になります/おせわになります} 신세 질게요</td><td>{お世話になりました/おせわになりました} 신세 많이 졌어요</td></tr>
+      </table>
+      <p><b>예외:</b> {おはようございます/おはよう_ございます}는 과거형으로 쓰지 않아요.</p>
+    </div>
+  </div>
+</section>
+
+<section id="h-desu" data-name="3. です를 붙이는 법칙">
+  <h2>3. です는 어디에 붙을까</h2>
+  <p class="lead">명사와 형용사에는 {です}, 동사에는 {ます}예요. 동사 기본형에 {です}를 바로 붙이면 틀려요.</p>
+  <div class="note"><div class="scroll"><table>
+    <tr><th>앞말</th><th>지금</th><th>과거</th><th>틀린 말</th></tr>
+    <tr><td><b>명사</b></td><td>{学生です/がくせいです}</td><td>{学生でした/がくせいでした}</td><td>✕ {学生だです/がくせいだです}</td></tr>
+    <tr><td><b>な형용사</b></td><td>{静かです/しずかです}</td><td>{静かでした/しずかでした}</td><td>✕ {静かなです/しずかなです}</td></tr>
+    <tr><td><b>い형용사</b></td><td>{おいしいです}</td><td><mark>{おいしかったです}</mark></td><td>✕ {おいしいでした}</td></tr>
+    <tr><td><b>동사</b></td><td><mark>{食べます/たべます}</mark></td><td>{食べました/たべました}</td><td>✕ {食べるです/たべるです}</td></tr>
+    <tr><td><b>~하고 싶다</b></td><td>{食べたいです/たべたいです}</td><td>{食べたかったです/たべたかったです}</td><td>✕ {食べたいでした/たべたいでした}</td></tr>
+    <tr><td><b>~하지 않다</b></td><td>{食べないです/たべないです}</td><td>{食べなかったです/たべなかったです}</td><td>✕ {食べないでした/たべないでした}</td></tr>
+  </table></div>
+  <ul>
+    <li><b>외우는 요령:</b> {い}로 끝나는 말({たい}, {ない} 포함)은 <b>자기가 먼저 과거로 바뀌고</b> {です}는 그대로 있어요.</li>
+    <li>{食べないです/たべないです}와 {食べません/たべません}은 같은 뜻이에요. {ません} 쪽이 조금 더 단정해요.</li>
+    <li>짧은 말 뒤에도 붙어요. {ソウルからです} 서울에서 왔어요, {これだけです} 이것뿐이에요, {まだです} 아직이에요.</li>
+    <li>동사 기본형 뒤에 붙은 것처럼 보이는 {行くんです/いくんです}(가거든요)는 사이에 <b lang="ja">ん</b>(응)이 들어간 다른 표현이에요. {行くでしょう/いくでしょう}(가겠지요)도 맞는 말이에요.</li>
+  </ul></div>
+</section>
+
+<section id="h-masu" data-name="4. ます의 예외">
+  <h2>4. 동사에 ます를 붙이면 무조건 존댓말일까</h2>
+  <p class="lead">네, <b>어떤 동사든</b> {ます}를 붙이면 공손한 말이 돼요. 예외는 뜻이 아니라 <b>붙이는 모양</b>에만 있어요.</p>
+  <div class="grid2">
+    <div class="note">
+      <h3>모양이 불규칙한 동사</h3>
+      <table>
+        <tr><th>종류</th><th>바뀌는 모양</th></tr>
+        <tr><td>완전 불규칙 두 개</td><td>{する} → {します}<br>{来る/くる} → {来ます/きます}</td></tr>
+        <tr><td>{り}가 {い}로 바뀌는 경어 다섯 개</td><td>{いらっしゃる} → {いらっしゃいます}<br>{おっしゃる} → {おっしゃいます}<br>{くださる} → {くださいます}<br>{なさる} → {なさいます}<br>{ござる} → {ございます}</td></tr>
+      </table>
+      <p>나머지는 <a href="#k-group">동사 세 종류</a> 규칙대로예요.</p>
+    </div>
+    <div class="note">
+      <h3>ます는 ‘-요’이지 ‘-시-’가 아니에요</h3>
+      <p>{ます}는 <b>듣는 사람</b>에게만 공손해요. 문장 속 주인공까지 높이려면 존경어를 써야 해요.</p>
+      <table>
+        <tr><td>{先生が来ます/せんせいがきます}</td><td>선생님이 와<b>요</b></td></tr>
+        <tr><td>{先生がいらっしゃいます/せんせいがいらっしゃいます}</td><td>선생님이 오<b>세</b>요</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="sents cols">
+明日/あした/내일 !行く/いく/간다 ^と/고 !思います/おも'います/생각해요|내일 갈 것 같아요.|문장 중간은 기본형으로 두고 맨 끝에만 ます를 붙여요.
+  </div>
+</section>
+
+<section id="h-pair" data-name="5. 존경어와 겸양어">
+  <h2>5. 존경어와 겸양어 짝 표</h2>
+  <p class="lead">자주 쓰는 동사는 한국어의 ‘먹다 → 드시다’처럼 <b>단어가 통째로</b> 바뀌어요.</p>
+  <div class="note"><div class="scroll"><table>
+    <tr><th>뜻</th><th>기본</th><th>존경어: 상대가</th><th>겸양어: 내가</th></tr>
+    <tr><td>가다·오다</td><td>{行く/いく} · {来る/くる}</td><td>{いらっしゃいます}</td><td>{参ります/まいります}</td></tr>
+    <tr><td>있다</td><td>{いる}</td><td>{いらっしゃいます}</td><td>{おります}</td></tr>
+    <tr><td>먹다·마시다</td><td>{食べる/たべる} · {飲む/のむ}</td><td>{召し上がります/めしあがります}</td><td>{いただきます}</td></tr>
+    <tr><td>하다</td><td>{する}</td><td>{なさいます}</td><td>{いたします}</td></tr>
+    <tr><td>말하다</td><td>{言う/いう}</td><td>{おっしゃいます}</td><td>{申します/もうします}</td></tr>
+    <tr><td>보다</td><td>{見る/みる}</td><td>{ご覧になります/ごらんになります}</td><td>{拝見します/はいけんします}</td></tr>
+    <tr><td>알고 있다</td><td>{知っている/しっている}</td><td>{ご存じです/ごぞんじです}</td><td>{存じております/ぞんじております}</td></tr>
+    <tr><td>만나다</td><td>{会う/あう}</td><td>{お会いになります/おあいになります}</td><td>{お目にかかります/おめにかかります}</td></tr>
+    <tr><td>묻다·찾아가다</td><td>{聞く/きく} · {行く/いく}</td><td>-</td><td>{伺います/うかがいます}</td></tr>
+    <tr><td>주다</td><td>{くれる} · {あげる}</td><td>{くださいます}</td><td>{差し上げます/さしあげます}</td></tr>
+  </table></div></div>
+  <div class="grid2">
+    <div class="note">
+      <h3>나머지 동사는 틀에 끼워요</h3>
+      <table>
+        <tr><th>종류</th><th>틀</th><th>예</th></tr>
+        <tr><td>존경어</td><td>{お} + [ます 뗀 동사] + {になります}</td><td>{お帰りになります/おかえりになります} 돌아가세요</td></tr>
+        <tr><td>가벼운 존경어</td><td>동사 + {れます}·{られます}</td><td>{行かれます/いかれます} 가세요</td></tr>
+        <tr><td>겸양어</td><td>{お} + [ます 뗀 동사] + {します}</td><td>{お持ちします/おもちします} 들어 드릴게요</td></tr>
+        <tr><td>겸양어</td><td>{ご} + [한자어] + {します}</td><td>{ご案内します/ごあんないします} 안내해 드릴게요</td></tr>
+      </table>
+    </div>
+    <div class="note">
+      <h3>일본인도 자주 틀리는 것</h3>
+      <ul>
+        <li><b>방향을 바꿔 쓰기:</b> 상대에게 {いただきますか}라고 물으면 상대를 낮추게 돼요. {召し上がりますか/めしあがりますか}가 맞아요.</li>
+        <li><b>두 번 높이기:</b> {おっしゃられます}는 존경어를 겹쳐 쓴 말이에요. {おっしゃいます}면 충분해요.</li>
+        <li><b>전용 단어 무시하기:</b> {見る/みる}에는 {ご覧になる/ごらんになる}가 있어서 {お見になる/おみになる}라고 하지 않아요.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="h-ogo" data-name="6. お와 ご">
+  <h2>6. 단어 앞에 붙는 お와 ご</h2>
+  <p class="lead">일본 고유어에는 {お}, 한자어에는 {ご}가 기본이에요. 다만 자주 쓰는 말에는 예외가 꽤 많아요.</p>
+  <div class="grid2">
+    <div class="note"><table>
+      <tr><th>규칙</th><th>예</th></tr>
+      <tr><td>{お} + 고유어</td><td>{お名前/おなまえ} 성함, {お部屋/おへや} 방, {お金/おかね} 돈</td></tr>
+      <tr><td>{ご} + 한자어</td><td>{ご家族/ごかぞく} 가족분, {ご予約/ごよやく} 예약, {ご注文/ごちゅうもん} 주문</td></tr>
+      <tr><td><b>예외:</b> 한자어인데 {お}</td><td>{お電話/おでんわ} 전화, {お時間/おじかん} 시간, {お料理/おりょうり} 요리</td></tr>
+      <tr><td><b>예외:</b> 고유어인데 {ご}</td><td>{ごゆっくり} 천천히, 편히</td></tr>
+    </table></div>
+    <div class="note"><ul>
+      <li>외래어에는 보통 안 붙여요. {ホテル}, {タクシー}는 그대로 써요.</li>
+      <li>상대를 높이는 말이라 <b>내 것에는 안 붙여요.</b> 내 이름은 {名前/なまえ}, 상대 이름은 {お名前/おなまえ}예요.</li>
+      <li>{ご飯/ごはん}, {お茶/おちゃ}, {お金/おかね}는 아예 한 단어로 굳어서 누구나 항상 붙여 말해요.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="h-san" data-name="7. 호칭">
+  <h2>7. 이름 뒤에 붙이는 말과 가족 호칭</h2>
+  <p class="lead">모르면 <b>성 + {さん}</b>이 가장 안전해요. <b>내 이름에는 절대 붙이지 않아요.</b></p>
+  <div class="grid2">
+    <div class="note"><table>
+      <tr><th>호칭</th><th>쓰는 곳</th></tr>
+      <tr><td>{さん}</td><td>~씨, ~님. 나이와 지위에 상관없이 두루 써요</td></tr>
+      <tr><td>{様/さま}</td><td>~님. 손님, 편지, 안내 방송</td></tr>
+      <tr><td>{先生/せんせい}</td><td>교사, 의사. 뒤에 {さん}을 더 붙이지 않아요</td></tr>
+      <tr><td>{君/くん}</td><td>주로 남자아이나 아랫사람</td></tr>
+      <tr><td>{ちゃん}</td><td>아이, 아주 친한 사이</td></tr>
+    </table></div>
+    <div class="note"><table>
+      <tr><th>가족</th><th>남에게 말하는 내 가족</th><th>상대의 가족</th></tr>
+      <tr><td>아버지</td><td>{父/ちち}</td><td>{お父さん/おとうさん}</td></tr>
+      <tr><td>어머니</td><td>{母/はは}</td><td>{お母さん/おかあさん}</td></tr>
+      <tr><td>형·오빠</td><td>{兄/あに}</td><td>{お兄さん/おにいさん}</td></tr>
+      <tr><td>누나·언니</td><td>{姉/あね}</td><td>{お姉さん/おねえさん}</td></tr>
+    </table>
+    <p>집에서 아버지를 직접 부를 때는 {お父さん/おとうさん}이라고 해요.</p></div>
+  </div>
+</section>
+
+<section id="h-korea" data-name="8. 한국어와 다른 점">
+  <h2>8. 한국어 감각으로 쓰면 틀리는 곳</h2>
+  <p class="lead">한국어는 ‘누가 윗사람인가’를, 일본어는 <b>‘내 편인가, 남인가’</b>를 먼저 따져요.</p>
+  <div class="note"><div class="scroll"><table>
+    <tr><th>상황</th><th>한국어</th><th>일본어</th></tr>
+    <tr><td>남에게 우리 아버지 이야기</td><td>아버지<b>께서</b> 집에 <b>계세요</b></td><td>{父は家にいます/ちち.はいえにいます}<br>높이지 않아요</td></tr>
+    <tr><td>거래처에 우리 사장 이야기</td><td>사장<b>님</b>은 안 <b>계십니다</b></td><td>{社長の田中はおりません/しゃちょうのたなか.はおりません}<br>우리 쪽이라 낮춰요</td></tr>
+    <tr><td>처음 만난 어린 어른</td><td>나이를 알면 말을 놓기도 해요</td><td>나이가 어려도 {です}, {ます}로 시작해요</td></tr>
+    <tr><td>‘당신’</td><td>잘 안 써요</td><td>{あなた}도 잘 안 써요. <b>이름 + {さん}</b>으로 불러요</td></tr>
+  </table></div></div>
+</section>
+
+<section id="h-use" data-name="9. 여행에서 쓰기">
+  <h2>9. 여행에서는 이만큼만</h2>
+  <p class="lead">같은 부탁도 길어질수록 정중해져요. 여행자는 <b>가운데 두 줄</b>이면 충분해요.</p>
+  <div class="grid2">
+    <div class="note"><table>
+      <tr><th>정중함</th><th>‘기다려 주세요’</th><th>누가</th></tr>
+      <tr><td>반말</td><td>{待って/まって}</td><td>친구</td></tr>
+      <tr><td><mark>보통</mark></td><td>{待ってください/まってください}</td><td>여행자</td></tr>
+      <tr><td><mark>부드럽게</mark></td><td>{待ってもらえますか/まってもらえますか}</td><td>여행자</td></tr>
+      <tr><td>정중</td><td>{待っていただけますか/まっていただけますか}</td><td>어려운 부탁</td></tr>
+      <tr><td>아주 정중</td><td>{お待ちいただけますか/おまちいただけますか}</td><td>점원, 업무</td></tr>
+    </table></div>
+    <div class="note"><h3>존경어로 물어도 대답은 ます로</h3><ul>
+      <li>점원이 {召し上がりますか/めしあがりますか}라고 물어도 나는 {食べます/たべます}라고 답해요. 내 행동에 존경어를 쓰면 <b>나를 높이는 말</b>이 돼요.</li>
+      <li>점원의 {いらっしゃいませ}에는 대답하지 않아도 돼요.</li>
+      <li>점원이 자주 하는 말은 <a href="#k-shop">점원의 존댓말</a>에 모아 두었어요.</li>
+    </ul></div>
+  </div>
+  <div class="sents cols">
+何/なに/무엇 ^を/을 !召し上がりますか/めしあがりますか/드시겠어요?|무엇을 드시겠어요?|존경어. 食べますか를 높인 말이에요.
+お部屋/おへや/방 ^へ/으로 !ご案内します/ごあんないします/안내할게요|방으로 안내해 드리겠습니다.|겸양어. 직원이 자기 행동을 낮춘 말이에요.
+お手洗い/おてあらい/화장실 ^は/은 あちら/저쪽 =でございます/입니다|화장실은 저쪽입니다.|です를 더 정중하게 한 말이에요.
+キム/김 ^と/이라고 !申します/もうします/합니다|김이라고 합니다.|겸양어지만 자기소개에서 누구나 써요.
+  </div>
+</section>
+</div>
+</div>
 <p id="none" class="wrap" hidden>찾는 말이 없어요. 더 짧게 검색해 보세요.</p>
 </main>
 
@@ -1069,9 +1299,9 @@
 <!-- 단어: 가나,한자,뜻#직역이나 쓰임 (한자와 # 뒤는 없어도 됨). 뜻은 그 상황에서 한국인이 실제로 하는 말로 적는다 -->
 <script type="text/plain" id="d-words">
 # greet 인사·기본 표현
-おはようございます,안녕하세요 (아침)#직역: 이르시네요;おはよう,안녕 (아침);こんにち.は,안녕하세요 (낮)#직역: 오늘은~;こんばん.は,안녕하세요 (저녁)#직역: 오늘 밤은~;おやすみなさい,안녕히 주무세요;さようなら,안녕히 가세요·안녕히 계세요#오래 헤어지는 느낌이라 평소에는 잘 안 써요;またね,또 봐 (반말)#직역: 또~;じゃあね,잘 가·안녕 (반말)#직역: 그럼~. 떠나는 쪽도 남는 쪽도 써요;また'あした,また明日,내일 봐 (반말)#직역: 내일 또
-はじめまして,初めまして,처음 뵙겠습니다#직역: 처음으로;よろしくおねがいします,よろしくお願いします,잘 부탁드립니다;ありがとうございます,감사합니다;ありがとう,고마워;どういたしまして,천만에요;すみません,죄송합니다·실례합니다·저기요#사람을 부를 때와 가벼운 감사에도 써요;ごめんなさい,미안합니다;しつれいします,失礼します,실례하겠습니다
-いただきます,잘 먹겠습니다#직역: (감사히) 받겠습니다;ごちそうさまでした,잘 먹었습니다#직역: 훌륭한 대접이었습니다;ただいま,다녀왔습니다#직역: 지금 막 (왔어요);おかえりなさい,お帰りなさい,어서 와요·다녀오셨어요#집에 돌아온 사람에게 하는 말;いってきます,行ってきます,다녀오겠습니다;いってらっしゃい,行ってらっしゃい,다녀오세요#직역: 갔다 오세요;おひさしぶりです,お久しぶりです,오랜만이에요;おつかれさまでした,お疲れ様でした,수고하셨습니다#직역: 피곤하셨지요;おめでとうございます,축하합니다;いらっしゃいませ,어서 오세요#가게에서 손님에게 하는 말. 대답은 안 해도 돼요;おねがいします,お願いします,부탁합니다;どうぞ,여기 있어요·그러세요#권하거나 내주거나 허락할 때 써요
+おはよう_ございます,안녕하세요 (아침)#직역: 이르시네요;おはよう,안녕 (아침);こんにち.は,안녕하세요 (낮)#직역: 오늘은~;こんばん.は,안녕하세요 (저녁)#직역: 오늘 밤은~;おやすみなさい,안녕히 주무세요;さようなら,안녕히 가세요·안녕히 계세요#오래 헤어지는 느낌이라 평소에는 잘 안 써요;またね,또 봐 (반말)#직역: 또~;じゃあね,잘 가·안녕 (반말)#직역: 그럼~. 떠나는 쪽도 남는 쪽도 써요;また'あした,また明日,내일 봐 (반말)#직역: 내일 또
+はじめまして,初めまして,처음 뵙겠습니다#직역: 처음으로;よろしく_おねがいします,よろしくお願いします,잘 부탁드립니다;ありがとう_ございます,감사합니다;ありがとう,고마워;どう_いたしまして,천만에요;すみません,죄송합니다·실례합니다·저기요#사람을 부를 때와 가벼운 감사에도 써요;ごめんなさい,미안합니다;しつれいします,失礼します,실례하겠습니다
+いただきます,잘 먹겠습니다#직역: (감사히) 받겠습니다;ごちそうさまでした,잘 먹었습니다#직역: 훌륭한 대접이었습니다;ただいま,다녀왔습니다#직역: 지금 막 (왔어요);おかえりなさい,お帰りなさい,어서 와요·다녀오셨어요#집에 돌아온 사람에게 하는 말;いってきます,行ってきます,다녀오겠습니다;いってらっしゃい,行ってらっしゃい,다녀오세요#직역: 갔다 오세요;おひさしぶりです,お久しぶりです,오랜만이에요;おつかれさまでした,お疲れ様でした,수고하셨습니다#직역: 피곤하셨지요;おめでとう_ございます,축하합니다;いらっしゃいませ,어서 오세요#가게에서 손님에게 하는 말. 대답은 안 해도 돼요;おねがいします,お願いします,부탁합니다;どうぞ,여기 있어요·그러세요#권하거나 내주거나 허락할 때 써요
 # reply 대답·맞장구
 はい,네;いいえ,아니요;うん,응;ううん,아니 (반말);そうです,그래요;そうですか,그래요?·그렇군요;ちがいます,違います,아니에요·달라요#직역: 다릅니다;わかりました,分かりました,알겠습니다;わかりません,分かりません,모르겠습니다;しりません,知りません,몰라요 (정보가 없음);だいじょうぶです,大丈夫です,괜찮아요;けっこうです,結構です,됐습니다·괜찮습니다 (사양)#직역: 충분합니다;もちろん,물론;なるほど,그렇군요·과연;ほんとう,本当,정말;うそ,嘘,거짓말#놀랐을 때 ‘말도 안 돼!’로도 써요;たぶん,多分,아마;いいですよ,좋아요·그러세요;だめです,안 돼요;むりです,無理です,무리예요·못 해요;もういちど,もう一度,한 번 더;ちょっと,좀·잠깐#‘ちょっと…’ 하고 말끝을 흐리면 거절이에요
 # people 사람·가족
@@ -1183,7 +1413,7 @@
 お名前/おなまえ/성함 ^は/은 何/なん/무엇 =ですか/이에요?|성함이 어떻게 되세요?
 日本/にほん/일본 ^は/은 +初めて/はじめて/처음 =です/이에요|일본은 처음이에요.
 日本語/にほんご/일본어 ^が/를 +少し/すこし/조금 +だけ/만 !話せます/はなせます/할_수_있어요|일본어를 조금만 할 수 있어요.
-+どうも/정말 =ありがとうございました/감사했습니다|정말 감사했습니다.
++どうも/정말 =ありがとう_ございました/감사했습니다|정말 감사했습니다.
 +また/또 !会いましょう/あいましょう/만나요|또 만나요.
 # r-talk 말이 안 통할 때
 =すみません/죄송해요 、 日本語/にほんご/일본어 ^が/를 !わかりません/몰라요|죄송해요, 일본어를 몰라요.
@@ -1597,6 +1827,7 @@ function pron(kana) {
   for (let i = 0; i < kana.length;) {
     const c = kana[i];
     if (c === "'") { v = ''; i++; continue; }
+    if (c === '_') { ro += ' '; ko += ' '; v = ''; i++; continue; }   /* 끊어 읽는 곳 */
     if (c === 'ー') { if (v) stretch(); i++; continue; }
     if ('っッんン'.includes(c)) {
       const n = at(i + 1), next = n ? KANA[kana.slice(i + 1, i + 1 + n)][0] : '';
@@ -1605,7 +1836,7 @@ function pron(kana) {
         batchim({ k: 'ㄱ', p: 'ㅂ' }[next[0]] || 'ㅅ');
       } else {
         ro += /^[aiueoy]/.test(next) ? "n'" : 'n';
-        batchim(!next || /^[kg]/.test(next) ? 'ㅇ' : /^[mbp]/.test(next) ? 'ㅁ' : 'ㄴ');
+        batchim(!next || /^[kgaiueoywhf]/.test(next) ? 'ㅇ' : /^[mbp]/.test(next) ? 'ㅁ' : 'ㄴ');
       }
       v = ''; i++; continue;
     }
@@ -1618,7 +1849,7 @@ function pron(kana) {
   }
   return [ro, ko];
 }
-const bare = s => s.replace(/[.']/g, '');
+const bare = s => s.replace(/[.'_]/g, '');
 const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f']/g, '').normalize('NFC').toLowerCase();
 /* 분류마다 { id, name, group, rows } */
 const parse = id => {
@@ -1636,7 +1867,7 @@ const WORDS = parse('d-words').map(c => ({ ...c, id: 'w-' + c.id, rows: c.rows.f
 $('#n-words').textContent = WORDS.reduce((n, c) => n + c.rows.length, 0).toLocaleString('ko');
 $('#t-words').innerHTML = WORDS.map(c => `<section id="${c.id}"><h2>${c.name}<small>${c.rows.length}개</small></h2><div class="wgrid">${c.rows.map(w => {
   const f = w.split(','), [ro, ko] = pron(f[0]), k = bare(f[0]), kj = f.length > 2 ? f[1] : '', [mean, note] = f[f.length - 1].split('#');
-  return `<button type="button" class="w ${k.length > 9 ? 'long' : ''}" data-say="${k}" data-q="${k} ${kj} ${plain(ro)} ${ko} ${mean}"><span class="wj" lang="ja">${small(k)}</span>${kj ? `<span class="kj" lang="ja">${kj}</span>` : ''}<span class="pr ro">${ro}</span><span class="pr">${ko}</span><span class="mn">${mean}</span>${note ? `<span class="nt">${note}</span>` : ''}</button>`;
+  return `<button type="button" class="w ${k.length > 9 ? 'long' : ''}" data-say="${k}" data-q="${k} ${kj} ${plain(ro)} ${ko} ${mean}${ro.includes(' ') ? ` ${plain(ro + '|' + ko).replaceAll(' ', '')}` : ''}"><span class="wj" lang="ja">${small(k)}</span>${kj ? `<span class="kj" lang="ja">${kj}</span>` : ''}<span class="pr ro">${ro}</span><span class="pr">${ko}</span><span class="mn">${mean}</span>${note ? `<span class="nt">${note}</span>` : ''}</button>`;
 }).join('')}</div></section>`).join('');
 
 /* ---------- 문장: 표기/읽기/뜻, 앞 기호는 품사 ---------- */
@@ -1657,7 +1888,7 @@ function sentence(line) {
     ros.push(ro); q += jp + ' ' + kana + ' ';
     return `<span class="tok r-${r}"><span class="tr" lang="ja">${f.length > 2 ? kana : ''}</span><span class="tj" lang="ja">${small(jp)}</span><span class="pr">${kr}</span><span class="mn">${mean}</span></span>`;
   }).join('');
-  return `<button type="button" class="s" data-say="${said}" data-q="${said} ${q}${plain(ros.join(' '))} ${ko}"><span class="toks">${toks}</span><span class="ko">${ko}</span><span class="ro pr">${ros.join(' ')}</span>${tip ? `<span class="tip">${tip}</span>` : ''}</button>`;
+  return `<div class="sc" data-q="${said} ${q}${plain(ros.join(' '))} ${ko}"><button type="button" class="s" data-say="${said}"><span class="toks za">${toks}</span><span class="zb"><span class="ko">${ko}</span><span class="ro pr">${ros.join(' ')}</span>${tip ? `<span class="tip">${tip}</span>` : ''}</span></button></div>`;
 }
 const SENTS = parse('d-sents');
 $('#t-sents').innerHTML = SENTS.map(c => `<section id="${c.id}" data-group="${c.group}"><h2>${c.name}<small>${c.rows.length}문장</small></h2><div class="sgrid2">${c.rows.map(sentence).join('')}</div></section>`).join('');
@@ -1696,7 +1927,7 @@ const opts = list => list.map(c => `<option value="${c.id}">${c.name}</option>`)
 const JUMP = {
   words: opts(WORDS),
   sents: () => opts(SENTS.filter(c => c.group === group)),
-  grammar: opts([...document.querySelectorAll('#v-grammar section')].map(s => ({ id: s.id, name: s.dataset.name }))),
+  grammar: () => opts([...document.querySelectorAll(document.body.classList.contains('keigo') ? '.kg section' : '.bs section')].map(s => ({ id: s.id, name: s.dataset.name }))),
 };
 function fillJump(view, id) {
   const o = JUMP[view];
@@ -1721,7 +1952,13 @@ function filter() {
 function route() {
   const id = decodeURIComponent(location.hash.slice(1)), sec = VIEWS.includes(id) ? null : id && document.getElementById(id);
   const box = sec && sec.closest('main > [id^="v-"]');
-  const view = box ? box.id.slice(2) : VIEWS.includes(id) ? id : 'simple';
+  const view = box ? box.id.slice(2) : VIEWS.includes(id) ? id : id === 'keigo' ? 'grammar' : 'simple';
+  /* 문법 탭 안의 경어 화면: 켜진 단추를 다시 누르면 기본 문법으로 돌아간다 */
+  const keigo = id === 'keigo' || !!(sec && sec.closest('.kg')), pt = $('.part a');
+  document.body.classList.toggle('keigo', keigo);
+  pt.hash = keigo ? 'grammar' : 'keigo';
+  pt.textContent = keigo ? '경어 ✕' : '경어';
+  if (keigo) pt.setAttribute('aria-current', 'true'); else pt.removeAttribute('aria-current');
   document.body.dataset.view = view;
   document.querySelectorAll('.seg a').forEach(a => a.hash === '#' + view ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
   document.querySelectorAll('[data-in]').forEach(e => { e.hidden = !e.dataset.in.split(' ').includes(view); });
@@ -1788,6 +2025,77 @@ deck.addEventListener('touchmove', e => {
 }));
 deck.addEventListener('gesturestart', e => e.preventDefault());   /* iOS 화면 확대 막기 */
 
+/* ---------- 문장 카드 크기: 손가락이 놓인 구역만 ---------- */
+let ratio = {}, sz = null;
+try { ratio = JSON.parse(localStorage.getItem('sent-zoom')) || {}; } catch {}
+const saveRatio = () => { try { localStorage.setItem('sent-zoom', JSON.stringify(ratio)); } catch {} };
+const cardKey = c => c.querySelector('.s').dataset.say;
+const nowAt = (c, k) => +c.style.getPropertyValue('--z' + k) || 1;
+const setPart = (c, k, v) => c.style.setProperty('--z' + k, Math.min(2, Math.max(.35, v)).toFixed(3));
+const showRatio = (c, r) => { setPart(c, 'a', r.a); setPart(c, 'b', r.b); };
+function keepButton(c, on) {
+  let b = c.querySelector('.keep');
+  if (!b) {
+    b = document.createElement('button');
+    b.type = 'button'; b.className = 'keep'; b.textContent = '비율 저장';
+    c.append(b);
+  }
+  b.setAttribute('aria-pressed', on);
+}
+document.querySelectorAll('.sc').forEach(c => {
+  const r = ratio[cardKey(c)];
+  if (r) { c.ratio = r; showRatio(c, r); keepButton(c, true); }
+});
+function zoneAt(x, y) {
+  const at = document.elementFromPoint(x, y), card = at && at.closest('.sc');
+  if (!card) return null;
+  const k = y < card.querySelector('.zb').getBoundingClientRect().top ? 'a' : 'b';
+  return { card, k, el: card.querySelector('.z' + k) };
+}
+/* 크기 조절이 끝나면 저장 단추를 보여 준다. 저장이 켜져 있으면 바로 저장하고, 원래 크기로 돌아왔으면 치운다 */
+function endSize(c) {
+  const b = c.querySelector('.keep'), on = !!b && b.getAttribute('aria-pressed') === 'true';
+  const r = { a: nowAt(c, 'a'), b: nowAt(c, 'b') };
+  if (Math.abs(r.a - 1) < .04 && Math.abs(r.b - 1) < .04) {
+    c.removeAttribute('style'); c.ratio = null;
+    if (b) b.remove();
+    if (on) { delete ratio[cardKey(c)]; saveRatio(); }
+    return;
+  }
+  c.ratio = r;
+  keepButton(c, on);
+  if (on) { ratio[cardKey(c)] = r; saveRatio(); }
+}
+const stopSize = () => { if (!sz) return; sz.el.classList.remove('on'); if (sz.moved) endSize(sz.card); sz = null; };
+['#v-sents', '#v-grammar'].map($).forEach(box => {
+  box.addEventListener('touchstart', e => {
+    if (e.touches.length !== 2) return stopSize();
+    const [a, b] = e.touches;
+    const z = zoneAt((a.clientX + b.clientX) / 2, (a.clientY + b.clientY) / 2) || zoneAt(a.clientX, a.clientY) || zoneAt(b.clientX, b.clientY);
+    if (!z) return;
+    sz = { ...z, d: spread(e), from: nowAt(z.card, z.k), moved: false };
+    sz.el.classList.add('on');
+  }, { passive: true });
+  box.addEventListener('touchmove', e => {
+    if (!sz || e.touches.length !== 2) return;
+    if (e.cancelable) e.preventDefault();
+    sz.moved = true;
+    setPart(sz.card, sz.k, sz.from * spread(e) / sz.d);
+  }, { passive: false });
+  box.addEventListener('touchend', stopSize);
+  box.addEventListener('touchcancel', stopSize);
+  box.addEventListener('gesturestart', e => { if (e.target.closest('.sc')) e.preventDefault(); });
+  box.addEventListener('wheel', e => {
+    if (!e.ctrlKey) return;
+    const z = zoneAt(e.clientX, e.clientY);
+    if (!z) return;
+    e.preventDefault();
+    setPart(z.card, z.k, nowAt(z.card, z.k) * Math.exp(-e.deltaY * (e.deltaMode ? .03 : .001)));
+    clearTimeout(z.card.timer);
+    z.card.timer = setTimeout(() => endSize(z.card), 250);
+  }, { passive: false });
+});
+
 const setBar = () => document.documentElement.style.setProperty('--barh', $('.bar').offsetHeight + 'px');
 addEventListener('resize', () => { setBar(); if (!pinch) setZoom(zoom); });
 addEventListener('hashchange', route);
@@ -1810,6 +2118,15 @@ document.addEventListener('click', e => {
   if (zb) {
     const keep = hold(innerWidth / 2, $('.bar').offsetHeight + 40);
     setZoom(zoom * (zb.dataset.zoom > 0 ? 1.15 : 1 / 1.15)); keep(); saveZoom();
+    return;
+  }
+  const kb = e.target.closest('.keep');
+  if (kb) {
+    const c = kb.closest('.sc'), on = kb.getAttribute('aria-pressed') !== 'true';
+    kb.setAttribute('aria-pressed', on);
+    if (on) ratio[cardKey(c)] = c.ratio; else delete ratio[cardKey(c)];
+    showRatio(c, on ? c.ratio : { a: 1, b: 1 });
+    saveRatio();
     return;
   }
   const g = e.target.closest('button[data-group]');
