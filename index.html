@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>일본어 가나 한눈에 보기</title>
+<title>일본어 가나·단어·문장·문법 한눈에 보기</title>
 <style>
   /* 히라가나: Klee One(교과서체), 가타카나: BIZ UDGothic(각진 고딕). 둘 다 SIL Open Font License */
   @font-face { font-family: "Kana"; font-weight: 100 900; unicode-range: U+3041-3096, U+309B-309E; src: url(data:font/woff2;base64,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) format("woff2"); }
@@ -69,16 +69,18 @@
   #status:empty { display: none; }
 
   /* 간단 / 상세 전환 */
-  [data-view="simple"] :is(#v-detail, .bar nav, footer, [data-toggle="show-org"]) { display: none; }
-  [data-view="detail"] #v-simple { display: none; }
+  [hidden] { display: none !important; }
+  main > [id^="v-"], [data-view="simple"] footer { display: none; }
+  [data-view="simple"] #v-simple, [data-view="detail"] #v-detail, [data-view="words"] #v-words,
+  [data-view="sents"] #v-sents, [data-view="grammar"] #v-grammar { display: block; }
   [data-view="simple"] .bar .wrap { max-width: 1560px; }
 
   :focus-visible { outline: 3px solid #1d5cc0; outline-offset: 2px; }
   .bar :focus-visible { outline-color: var(--marker); outline-offset: -3px; }
 
   /* ---------- 섹션 ---------- */
-  #v-detail { font-size: .9rem; }
-  section { padding: 28px 0 8px; scroll-margin-top: 84px; }
+  #v-detail, .study { font-size: .9rem; }
+  section { padding: 28px 0 8px; scroll-margin-top: var(--barh, 90px); }
   .intro { padding-top: 24px; color: var(--ink-2); max-width: 48em; }
   .lead { margin: 4px 0 12px; color: var(--ink-2); max-width: 48em; }
   .split { display: grid; gap: 16px; align-items: start; }
@@ -176,6 +178,66 @@
     .simple .board.c3 .k.hira { font-size: 1.25rem; }
   }
 
+  /* ---------- 단어 · 문장 · 문법 ---------- */
+  .find { display: flex; gap: 8px; margin-top: 7px; }
+  .find .seg button { border: 0; background: none; color: #fff; font: 700 .85rem/1 var(--text); padding: 7px 12px; border-radius: 6px; cursor: pointer; white-space: nowrap; }
+  .find .seg button[aria-pressed="true"] { background: #fff; color: var(--ink); }
+  .find select, .find input { font: 400 1rem/1.3 var(--text); color: var(--ink); background: #fff; border: 0; border-radius: 6px; padding: 5px 8px; min-width: 0; height: 34px; }
+  .find select { flex: 0 1 230px; }
+  .find input { flex: 0 1 280px; }
+  .study { padding-bottom: 24px; }
+  .study section { padding-top: 22px; }
+  .study a { color: #1d5cc0; }
+  .study h2 { font-size: 1.1rem; }
+  .study h2 small { font-size: .8rem; font-weight: 400; color: var(--ink-2); margin-left: 6px; }
+  #none { padding-top: 24px; padding-bottom: 40px; }
+  .scroll { overflow-x: auto; }
+  .scroll table { min-width: 520px; }
+
+  .w, .s { appearance: none; font: inherit; color: inherit; text-align: left; background: var(--sheet); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; min-width: 0; }
+  .wgrid { display: grid; gap: 8px; margin-top: 8px; grid-template-columns: repeat(auto-fill, minmax(178px, 1fr)); }
+  .w { padding: 7px 11px 8px; display: flex; flex-direction: column; }
+  .w > span { display: block; }
+  .w .wj { font: 1.2rem/1.45 var(--kana); }
+  .w .wj i { display: inline-block; font-style: normal; font-size: .8em; color: var(--ink-2); margin-left: 7px; }
+  .w .pr { font-size: .8rem; line-height: 1.4; color: var(--ink-2); }
+  .w .pr b { color: var(--ink); }
+  .w .mn { font-weight: 700; line-height: 1.45; }
+
+  .sgrid2, .sents { display: grid; gap: 10px; align-content: start; }
+  .sgrid2 { margin-top: 8px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sents.cols { margin-top: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+  .s { padding: 10px 14px 11px; display: flex; flex-direction: column; }
+  .s > span { display: block; }
+  .toks { display: flex !important; flex-wrap: wrap; align-items: flex-end; gap: 6px 5px; }
+  .tok { display: inline-flex; flex-direction: column; align-items: center; text-align: center; line-height: 1.35; }
+  .tok .tr { font: .72rem/1.3 var(--kana); color: var(--ink-2); min-height: 1.3em; }
+  .tok .tj { font: 1.2rem/1.5 var(--kana); padding: 0 5px; border-radius: 5px 5px 0 0; background: var(--rb); border-bottom: 3px solid var(--rc); white-space: nowrap; }
+  .tok .pr { font-size: .74rem; margin-top: 2px; }
+  .tok .mn { font-size: .74rem; font-weight: 700; color: var(--rc); }
+  .sep { align-self: center; font: 1.2rem/1 var(--kana); }
+  .r-n { --rc: #1d5cc0; --rb: #eaf1fd; }
+  .r-p { --rc: #b84500; --rb: #ffeadb; }
+  .r-v { --rc: #177245; --rb: #e4f4ea; }
+  .r-a { --rc: #7638a8; --rb: #f3eafa; }
+  .r-e { --rc: #4b5a6e; --rb: #edf0f4; }
+  .r-x { --rc: #806000; --rb: #faf3d9; }
+  .s .ko { margin-top: 7px; font-size: .95rem; font-weight: 700; line-height: 1.5; }
+  .s .ro { font-size: .8rem; font-weight: 400; line-height: 1.45; color: var(--ink-2); }
+  .s .tip { margin-top: 5px; padding-top: 5px; border-top: 1px dotted #b3bfcd; font-size: .84rem; line-height: 1.55; color: var(--ink-2); }
+  .legend { display: flex; flex-wrap: wrap; gap: 5px 8px; margin-top: 8px; }
+  .legend span { font-size: .8rem; line-height: 1.5; padding: 0 8px; background: var(--rb); border-bottom: 3px solid var(--rc); border-radius: 5px 5px 0 0; }
+  .jw { white-space: nowrap; }
+  .jw ruby { font-size: 1.12em; font-family: var(--kana); }
+  .jw rt { font-size: .6em; color: var(--ink-2); }
+  .jw .pr { font-size: .8em; color: var(--ink-2); margin-left: 3px; }
+  @media (hover: hover) { .w:hover, .s:hover { border-color: var(--ink-2); } }
+
+  .hide-pron :is(.w, .s):not(.open) .pr, .hide-pron .jw .pr,
+  .hide-mean :is(.w, .s):not(.open) :is(.mn, .ko, .tip),
+  .hide-furi .s:not(.open) .tr, .hide-furi .jw rt, .hide-furi .w:not(.open) .wj.has-kj b { opacity: 0; }
+  .w .wj b { font-weight: 400; }
+
   /* ---------- 설명 ---------- */
   .note { background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; padding: 14px clamp(12px, 2vw, 18px); }
   .note > * + * { margin-top: 8px; }
@@ -229,17 +291,30 @@
 
   @media (max-width: 640px) {
     :root { --kh: 1.6rem; --ks: 1.35rem; }
-    #v-detail { font-size: .86rem; }
+    #v-detail, .study { font-size: .86rem; }
+    .row { flex-wrap: wrap; }
+    .row > .seg { width: 100%; }
+    .row > .seg a { flex: 1; text-align: center; }
+    .find .seg button { padding: 9px 10px; }
+    .wgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+    .w { padding: 6px 8px; }
+    .w .wj { font-size: 1.1rem; }
+    .sgrid2 { grid-template-columns: minmax(0, 1fr); }
+    .study .note { overflow-x: auto; }
+    .study td .jw { display: inline-block; vertical-align: bottom; }
+    .study td .jw .pr { display: block; margin: 0; line-height: 1.3; }
+    .s { padding: 9px 10px; }
+    .tok .tj { font-size: 1.1rem; }
     .cell { padding: 3px 1px 4px; }
     .hint { height: 1rem; line-height: 1rem; font-size: .7rem; }
     .board.c5 { grid-template-columns: 44px repeat(5, minmax(0, 1fr)); }
     .board.c3 { grid-template-columns: 50px repeat(3, minmax(0, 1fr)); }
     .bar h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
     .row { gap: 8px; }
-    .seg a { padding: 11px 14px; }
-    .tools button { padding: 12px 10px; }
+    .seg a { padding: 10px 4px; }
+    .tools button { padding: 9px 10px; }
     .bar nav a { padding: 8px 10px; }
-    section { padding-top: 22px; scroll-margin-top: 104px; }
+    section { padding-top: 22px; }
     .word { padding: 6px 10px; }
     .hk { display: none; }
     .label { padding: 4px 2px 4px 5px; }
@@ -262,19 +337,24 @@
 <header class="bar">
   <div class="wrap">
     <div class="row">
-      <h1>일본어 가나</h1>
+      <h1>일본어 공부</h1>
       <div class="seg" role="group" aria-label="보기 선택">
         <a href="#simple">간단</a>
         <a href="#detail">상세</a>
+        <a href="#words">단어</a>
+        <a href="#sents">문장</a>
+        <a href="#grammar">문법</a>
       </div>
       <div class="tools" role="group" aria-label="보기 설정">
         <button type="button" data-toggle="hide-pron" aria-pressed="false">발음 가리기</button>
-        <button type="button" data-toggle="hide-hira" aria-pressed="false">히라가나 가리기</button>
-        <button type="button" data-toggle="hide-kata" aria-pressed="false">가타카나 가리기</button>
-        <button type="button" data-toggle="show-org" aria-pressed="false">원래 한자 보기</button>
+        <button type="button" data-in="simple detail" data-toggle="hide-hira" aria-pressed="false">히라가나 가리기</button>
+        <button type="button" data-in="simple detail" data-toggle="hide-kata" aria-pressed="false">가타카나 가리기</button>
+        <button type="button" data-in="detail" data-toggle="show-org" aria-pressed="false">원래 한자 보기</button>
+        <button type="button" data-in="words sents grammar" data-toggle="hide-mean" aria-pressed="false">뜻 가리기</button>
+        <button type="button" data-in="words sents grammar" data-toggle="hide-furi" aria-pressed="false">한자 읽기 가리기</button>
       </div>
     </div>
-    <nav aria-label="바로가기">
+    <nav aria-label="바로가기" data-in="detail">
       <a href="#seion">청음</a>
       <a href="#dakuon">탁음·반탁음</a>
       <a href="#yoon">요음</a>
@@ -283,6 +363,14 @@
       <a href="#confuse">헷갈리는 글자</a>
       <a href="#tips">외우는 요령</a>
     </nav>
+    <div class="find" data-in="words sents grammar">
+      <div class="seg" role="group" aria-label="문장 종류" data-in="sents">
+        <button type="button" data-group="real">실전용</button>
+        <button type="button" data-group="gram">문법용</button>
+      </div>
+      <select id="jump" aria-label="분류 바로가기"></select>
+      <input id="q" type="search" data-in="words sents" placeholder="검색: 물, みず, mizu" aria-label="한국어, 일본어, 로마자로 검색" autocomplete="off">
+    </div>
   </div>
 </header>
 <div id="status" role="status"></div>
@@ -413,7 +501,7 @@
       <div class="note">
         <h3>같은 ‘개’인데 h, b, p로 바뀌어요</h3>
         <p>긴 물건을 세는 ほん은 앞 소리에 따라 세 가지로 바뀌어요. っ 뒤에서는 ぽ, ん 뒤에서는 ぼ가 됐어요.</p>
-        <div class="words" data-w="にほん|nihon|니혼|두 자루 (그대로 h);さんぼん|sanbon|삼봉|세 자루 (ん 뒤에서 b);いっぽん|ippon|입퐁|한 자루 (っ 뒤에서 p)"></div>
+        <div class="words" data-w="にほん|nihon|니홍|두 자루 (그대로 h);さんぼん|sanbon|삼봉|세 자루 (ん 뒤에서 b);いっぽん|ippon|입퐁|한 자루 (っ 뒤에서 p)"></div>
       </div>
       <div class="note">
         <h3>표에 없는 특별한 경우</h3>
@@ -497,7 +585,7 @@
         <table>
           <tr><th>앞 글자</th><th>더 쓰는 글자</th><th>예</th></tr>
           <tr class="v-a"><td>あ단</td><td>あ</td><td><span class="jp" lang="ja">おかあさん</span> okāsan 오카아상, 어머니</td></tr>
-          <tr><td>い단</td><td>い</td><td><span class="jp" lang="ja">おにいさん</span> onīsan 오니이상, 형·오빠</td></tr>
+          <tr><td>い단</td><td>い</td><td><span class="jp" lang="ja">おにいさん</span> oniisan 오니이상, 형·오빠</td></tr>
           <tr><td>う단</td><td>う</td><td><span class="jp" lang="ja">くうき</span> kūki 쿠우키, 공기</td></tr>
           <tr><td>え단</td><td><b>い</b> (가끔 え)</td><td><span class="jp" lang="ja">せんせい</span> sensei 센세에, 선생님</td></tr>
           <tr><td>お단</td><td><b>う</b> (가끔 お)</td><td><span class="jp" lang="ja">おとうさん</span> otōsan 오토오상, 아버지</td></tr>
@@ -596,11 +684,760 @@
     </div>
   </section>
 </div>
+
+<!-- ================= 단어 ================= -->
+<div id="v-words" class="wrap study">
+  <p class="intro">여행과 일상에서 자주 쓰는 단어 <b id="n-words"></b>개예요. 카드를 누르면 소리가 나고, 가려 둔 발음과 뜻이 그 카드만 보여요.</p>
+  <div id="t-words"></div>
+</div>
+
+<!-- ================= 문장 ================= -->
+<div id="v-sents" class="wrap study">
+  <p class="intro">일본어는 띄어쓰기가 없어서 <b>한 단어를 한 칸</b>으로 나눴어요. 칸마다 위에서부터 한자 읽는 법, 일본어, 한글 발음, 뜻이에요. 실제로는 전부 붙여 써요.</p>
+  <p class="legend"></p>
+  <div id="t-sents"></div>
+</div>
+
+<!-- ================= 문법 ================= -->
+<div id="v-grammar" class="wrap study">
+<p class="intro">여행에서 바로 쓰는 문법만 모았어요. 한국어와 닮은 점이 많아서 <b>다른 부분만</b> 집중하면 돼요. 예문을 누르면 소리가 나고, 더 많은 예문은 <a href="#g-order">문장 탭의 ‘문법 이해용’</a>에 있어요.</p>
+
+<section id="k-order" data-name="1. 어순">
+  <h2>1. 어순: 한국어 순서 그대로</h2>
+  <p class="lead">단어를 한국어 순서대로 놓고 조사만 바꾸면 문장이 돼요. 동사는 맨 뒤에 와요.</p>
+  <div class="grid2">
+    <div class="sents">
+私/わたし/나 ^は/는 駅/えき/역 ^で/에서 切符/きっぷ/표 ^を/를 !買います/かいます/사요|나는 역에서 표를 사요.
+駅/えき/역 ^で/에서 !買います/かいます/사요|역에서 사요.|뻔한 말은 빼도 돼요. 한국어와 같아요.
+    </div>
+    <div class="note">
+      <h3>띄어쓰기가 없는데 어떻게 끊어 읽을까</h3>
+      <ul>
+        <li><b>한자가 시작되는 곳</b>이 보통 새 단어의 시작이에요. 한자는 뜻을, 뒤의 히라가나는 조사나 어미를 맡아요.</li>
+        <li><b>가타카나 덩어리</b>는 대부분 외래어 한 단어예요.</li>
+        <li><b>{は} {が} {を} {に} {で}</b>가 보이면 앞말이 끝났다는 신호예요.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="k-desu" data-name="2. です 이에요">
+  <h2>2. です: ~이에요</h2>
+  <p class="lead">명사 뒤에 붙이면 정중한 문장이 끝나요. 이 표 하나로 할 수 있는 말이 아주 많아요.</p>
+  <div class="grid2">
+    <div class="note"><table>
+      <tr><th>뜻</th><th>정중하게</th><th>편하게</th></tr>
+      <tr><td>~이에요</td><td>{です}</td><td>{だ}</td></tr>
+      <tr><td>~이 아니에요</td><td>{じゃないです}</td><td>{じゃない}</td></tr>
+      <tr><td>~이었어요</td><td>{でした}</td><td>{だった}</td></tr>
+      <tr><td>~이 아니었어요</td><td>{じゃなかったです}</td><td>{じゃなかった}</td></tr>
+      <tr><td>~이에요?</td><td>{ですか}</td><td>끝을 올려 말해요</td></tr>
+    </table>
+    <p>안내문이나 격식 있는 자리에서는 {じゃないです} 대신 {で.はありません}을 써요.</p></div>
+    <div class="sents">
+韓国人/かんこくじん/한국인 =です/이에요|한국인이에요.
+学生/がくせい/학생 =じゃないです/이_아니에요|학생이 아니에요.
+いくら/얼마 =ですか/예요?|얼마예요?
+    </div>
+  </div>
+</section>
+
+<section id="k-josa" data-name="3. 조사 한눈에">
+  <h2>3. 조사 한눈에</h2>
+  <p class="lead">조사는 짧지만 문장의 뼈대예요. 한국어와 짝을 지어 외우면 빨라요. 받침에 따라 모양이 바뀌지 않아서 오히려 더 쉬워요.</p>
+  <div class="grid2">
+    <div class="note"><table>
+      <tr><th>조사</th><th>한국어</th><th>기억할 점</th></tr>
+      <tr><td>{.は}</td><td>은/는</td><td>조사일 때는 ‘하’가 아니라 <b>‘와’</b></td></tr>
+      <tr><td>{が}</td><td>이/가</td><td>새 정보, 묻는 말 뒤</td></tr>
+      <tr><td>{を}</td><td>을/를</td><td>조사로만 쓰는 글자</td></tr>
+      <tr><td>{に}</td><td>에, 에게</td><td>시각, 도착점, 있는 곳</td></tr>
+      <tr><td>{で}</td><td>에서, (으)로</td><td>행동하는 곳, 수단</td></tr>
+      <tr><td>{.へ}</td><td>(으)로</td><td>방향. <b>‘에’</b>로 읽어요</td></tr>
+      <tr><td>{の}</td><td>의, ~의 것</td><td>명사와 명사 사이에 거의 항상</td></tr>
+      <tr><td>{と}</td><td>와/과, 라고</td><td>함께, 인용</td></tr>
+      <tr><td>{も}</td><td>도</td><td>한국어와 소리도 비슷해요</td></tr>
+      <tr><td>{から} {まで}</td><td>부터 · 까지</td><td>시간과 장소 모두</td></tr>
+      <tr><td>{より}</td><td>보다</td><td>비교</td></tr>
+    </table></div>
+    <div class="note">
+      <h3>한국어와 달라서 틀리기 쉬운 짝</h3>
+      <table>
+        <tr><th>한국어</th><th>일본어</th></tr>
+        <tr><td>버스<b>를</b> 타다</td><td>{バス}<mark>{に}</mark>{乗る/のる}</td></tr>
+        <tr><td>친구<b>를</b> 만나다</td><td>{友達/ともだち}<mark>{に}</mark>{会う/あう}</td></tr>
+        <tr><td>초밥<b>을</b> 좋아하다</td><td>{寿司/すし}<mark>{が}</mark>{好き/すき}</td></tr>
+        <tr><td>일본어<b>를</b> 할 수 있다</td><td>{日本語/にほんご}<mark>{が}</mark>{できる}</td></tr>
+        <tr><td>일본어 책</td><td>{日本語/にほんご}<mark>{の}</mark>{本/ほん}</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="k-waga" data-name="4. は와 が">
+  <h2>4. は와 が: 은/는과 이/가</h2>
+  <p class="lead">한국어의 은/는, 이/가 감각을 그대로 쓰면 거의 맞아요.</p>
+  <div class="grid2">
+    <div class="note"><ul>
+      <li><b>{.は}</b>는 이미 아는 것을 주제로 꺼내요. 중요한 말은 <b>뒤</b>에 있어요.</li>
+      <li><b>{が}</b>는 바로 그것이라고 콕 집어요. 중요한 말은 <b>앞</b>에 있어요.</li>
+      <li>{だれ}, {何/なに}, {どこ} 같은 묻는 말이 주어면 항상 {が}예요.</li>
+      <li>좋아하다, 할 수 있다, 원하다의 대상에도 {が}를 써요.</li>
+    </ul></div>
+    <div class="sents">
+トイレ/화장실 ^は/은 どこ/어디 =ですか/예요?|화장실은 어디예요?|‘어디’가 궁금해요.
+どれ/어느_것 ^が/이 *おいしいですか/맛있어요?|어느 게 맛있어요?|‘어느 것’이 궁금해요.
+    </div>
+  </div>
+</section>
+
+<section id="k-nide" data-name="5. に와 で">
+  <h2>5. に와 で: 에와 에서</h2>
+  <p class="lead">한국어로 ‘에’면 に, ‘에서’면 で로 옮기면 대부분 맞아요.</p>
+  <div class="grid2">
+    <div class="note"><table>
+      <tr><th></th><th>{に} 점</th><th>{で} 무대·도구</th></tr>
+      <tr><td>장소</td><td>있는 곳, 도착하는 곳</td><td>행동하는 곳</td></tr>
+      <tr><td>시간</td><td>몇 시에, 며칠에</td><td>~만에, ~로 끝</td></tr>
+      <tr><td>그 밖에</td><td>누구에게</td><td>카드로, 버스로, 일본어로</td></tr>
+    </table>
+    <p>{今日/きょう}, {明日/あした}, {毎日/まいにち}에는 {に}를 붙이지 않아요. ‘오늘에’라고 하지 않는 것과 같아요.</p></div>
+    <div class="sents">
+ホテル/호텔 ^に/에 !います/있어요|호텔에 있어요.
+ホテル/호텔 ^で/에서 !食べます/たべます/먹어요|호텔에서 먹어요.
+カード/카드 ^で/로 !払います/はらいます/내요|카드로 내요.
+    </div>
+  </div>
+</section>
+
+<section id="k-koso" data-name="6. 이·그·저·어느">
+  <h2>6. こ · そ · あ · ど: 이 · 그 · 저 · 어느</h2>
+  <p class="lead">첫 글자가 거리를, 뒷부분이 종류를 나타내요. 가로세로만 알면 표 전체가 외워져요.</p>
+  <div class="note"><div class="scroll"><table>
+    <tr><th></th><th>こ 나와 가까움</th><th>そ 상대와 가까움</th><th>あ 둘 다 멂</th><th>ど 모름</th></tr>
+    <tr><td>~것</td><td>{これ}</td><td>{それ}</td><td>{あれ}</td><td>{どれ}</td></tr>
+    <tr><td>~ + 명사</td><td>{この}</td><td>{その}</td><td>{あの}</td><td>{どの}</td></tr>
+    <tr><td>장소</td><td>{ここ}</td><td>{そこ}</td><td><mark>{あそこ}</mark></td><td>{どこ}</td></tr>
+    <tr><td>~쪽 (정중)</td><td>{こちら}</td><td>{そちら}</td><td>{あちら}</td><td>{どちら}</td></tr>
+    <tr><td>~런</td><td>{こんな}</td><td>{そんな}</td><td>{あんな}</td><td>{どんな}</td></tr>
+  </table></div>
+  <p>메뉴판을 가리키며 {これ}, {ください}만 말해도 주문이 돼요.</p></div>
+</section>
+
+<section id="k-aru" data-name="7. 있다: ある・いる">
+  <h2>7. ある와 いる: ‘있다’가 두 개</h2>
+  <p class="lead">스스로 움직이는 생물이면 いる, 아니면 ある예요.</p>
+  <div class="grid2">
+    <div class="note"><table>
+      <tr><th></th><th>있어요</th><th>없어요</th></tr>
+      <tr><td>사람·동물</td><td>{います}</td><td>{いません}</td></tr>
+      <tr><td>물건·장소·시간</td><td>{あります}</td><td>{ありません}</td></tr>
+    </table>
+    <p>가게에서 물건을 찾을 때는 <b>물건 이름 + {ありますか}</b>면 충분해요.</p></div>
+    <div class="sents">
+傘/かさ/우산 ^は/은 !ありますか/있어요?|우산 있어요?
+店員さん/てんいんさん/점원 ^は/은 !いますか/있어요?|점원 계세요?
+    </div>
+  </div>
+</section>
+
+<section id="k-group" data-name="8. 동사와 ます">
+  <h2>8. 동사 세 종류와 ます</h2>
+  <p class="lead">사전에 나오는 동사는 모두 う단으로 끝나요. ます를 붙이면 바로 존댓말이 돼요.</p>
+  <div class="grid2">
+    <div class="note">
+      <table>
+        <tr><th>종류</th><th>구별법</th><th>ます 붙이기</th></tr>
+        <tr><td><b>1그룹</b></td><td>아래 둘이 아닌 나머지 전부</td><td>끝을 <b>う단 → い단</b><br>{飲む/のむ} → {飲みます/のみます}</td></tr>
+        <tr><td><b>2그룹</b></td><td>{る}로 끝나고 그 앞이 い단·え단</td><td><b>{る}만 떼기</b><br>{食べる/たべる} → {食べます/たべます}</td></tr>
+        <tr><td><b>3그룹</b></td><td>딱 두 개</td><td>{する} → {します}<br>{来る/くる} → {来ます/きます}</td></tr>
+      </table>
+      <p><b>예외:</b> {帰る/かえる}, {入る/はいる}, {走る/はしる}, {切る/きる}, {知る/しる}는 2그룹처럼 생겼지만 1그룹이에요. {帰ります/かえります}가 맞아요.</p>
+    </div>
+    <div class="note">
+      <h3>ます만 바꾸면 되는 다섯 가지 뜻</h3>
+      <table>
+        <tr><th>뜻</th><th>모양</th><th>마시다</th></tr>
+        <tr><td>해요·할게요</td><td>{ます}</td><td>{飲みます/のみます}</td></tr>
+        <tr><td>안 해요</td><td>{ません}</td><td>{飲みません/のみません}</td></tr>
+        <tr><td>했어요</td><td>{ました}</td><td>{飲みました/のみました}</td></tr>
+        <tr><td>안 했어요</td><td>{ませんでした}</td><td>{飲みませんでした/のみませんでした}</td></tr>
+        <tr><td>합시다</td><td>{ましょう}</td><td>{飲みましょう/のみましょう}</td></tr>
+      </table>
+      <p>미래형이 따로 없어요. {明日/あした}를 붙이면 ‘내일 할 거예요’가 돼요.</p>
+    </div>
+  </div>
+</section>
+
+<section id="k-te" data-name="9. て형">
+  <h2>9. て형: ~해서, ~하고</h2>
+  <p class="lead">여행에서 가장 쓸모 있는 모양이에요. 뒤에 무엇을 붙이느냐로 부탁, 허락, 진행이 모두 돼요.</p>
+  <div class="grid2">
+    <div class="note">
+      <h3>만드는 법</h3>
+      <table>
+        <tr><th>끝 글자</th><th>바뀌는 모양</th><th>예</th></tr>
+        <tr><td>{う} {つ} {る}</td><td>{って}</td><td>{買う/かう} → {買って/かって}</td></tr>
+        <tr><td>{む} {ぶ} {ぬ}</td><td>{んで}</td><td>{飲む/のむ} → {飲んで/のんで}</td></tr>
+        <tr><td>{く}</td><td>{いて}</td><td>{書く/かく} → {書いて/かいて}</td></tr>
+        <tr><td>{ぐ}</td><td>{いで}</td><td>{泳ぐ/およぐ} → {泳いで/およいで}</td></tr>
+        <tr><td>{す}</td><td>{して}</td><td>{話す/はなす} → {話して/はなして}</td></tr>
+        <tr><td>2그룹</td><td>{る} 떼고 {て}</td><td>{見る/みる} → {見て/みて}</td></tr>
+        <tr><td>3그룹</td><td>그냥 외우기</td><td>{する} → {して}<br>{来る/くる} → {来て/きて}</td></tr>
+      </table>
+      <p><b>예외 하나:</b> {行く/いく}는 {行って/いって}예요. 과거 반말은 {て}를 {た}로, {で}를 {だ}로만 바꾸면 돼요. {買った/かった}는 ‘샀다’예요.</p>
+    </div>
+    <div class="note">
+      <h3>て 뒤에 붙이기</h3>
+      <table>
+        <tr><th>붙이는 말</th><th>뜻</th></tr>
+        <tr><td>{ください}</td><td>~해 주세요</td></tr>
+        <tr><td>{もらえますか}</td><td>~해 주실 수 있어요? (더 부드러움)</td></tr>
+        <tr><td>{もいいですか}</td><td>~해도 돼요?</td></tr>
+        <tr><td>{.はいけません}</td><td>~하면 안 돼요</td></tr>
+        <tr><td>{います}</td><td>~하고 있어요</td></tr>
+        <tr><td>{みます}</td><td>~해 볼게요</td></tr>
+        <tr><td>{から}</td><td>~하고 나서</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="sents cols">
+!食べて/たべて/먹어 =ください/주세요|드세요.
+!食べても/たべても/먹어도 *いいですか/괜찮아요?|먹어도 돼요?
+!食べて/たべて/먹고 !います/있어요|먹고 있어요.
+!食べて/たべて/먹고 ^から/나서 !行きます/いきます/가요|먹고 나서 가요.
+  </div>
+</section>
+
+<section id="k-nai" data-name="10. ない 부정">
+  <h2>10. ない: 안 ~하다</h2>
+  <p class="lead">친구끼리 하는 부정이에요. 안내문의 ‘하지 마세요’도 여기서 나와요.</p>
+  <div class="grid2">
+    <div class="note"><table>
+      <tr><th>종류</th><th>만드는 법</th><th>예</th></tr>
+      <tr><td>1그룹</td><td>う단 → <b>あ단</b> + {ない}</td><td>{飲む/のむ} → {飲まない/のまない}</td></tr>
+      <tr><td>{う}로 끝나면</td><td>{う} → <b>{わ}</b> + {ない}</td><td>{買う/かう} → {買わない/かわない}</td></tr>
+      <tr><td>2그룹</td><td>{る} 떼고 {ない}</td><td>{食べる/たべる} → {食べない/たべない}</td></tr>
+      <tr><td>3그룹</td><td>그냥 외우기</td><td>{しない}, {来ない/こない}</td></tr>
+    </table>
+    <p>{ある}의 부정은 그냥 {ない}예요.</p></div>
+    <div class="sents">
+!触らないで/さわらないで/만지지_말아 =ください/주세요|만지지 마세요.|ない + でください는 ‘~하지 마세요’예요.
+!行かなくても/いかなくても/안_가도 *いいです/괜찮아요|안 가도 돼요.
+!予約しなければ/よやくしなければ/예약하지_않으면 !なりません/안_돼요|예약해야 해요.
+    </div>
+  </div>
+</section>
+
+<section id="k-adj" data-name="11. 형용사 두 종류">
+  <h2>11. 형용사 두 종류</h2>
+  <p class="lead">い형용사는 스스로 모양이 바뀌고, な형용사는 명사처럼 です가 대신 바뀌어요.</p>
+  <div class="grid2">
+    <div class="note"><table>
+      <tr><th></th><th>い형용사<br>비싸다</th><th>な형용사<br>조용하다</th></tr>
+      <tr><td>~해요</td><td>{高いです/たかいです}</td><td>{静かです/しずかです}</td></tr>
+      <tr><td>~한 + 명사</td><td>{高い/たかい}</td><td>{静かな/しずかな}</td></tr>
+      <tr><td>~하지 않아요</td><td>{高くないです/たかくないです}</td><td>{静かじゃないです/しずかじゃないです}</td></tr>
+      <tr><td>~했어요</td><td>{高かったです/たかかったです}</td><td>{静かでした/しずかでした}</td></tr>
+      <tr><td>~하고</td><td>{高くて/たかくて}</td><td>{静かで/しずかで}</td></tr>
+      <tr><td>~하게</td><td>{高く/たかく}</td><td>{静かに/しずかに}</td></tr>
+    </table></div>
+    <div class="note"><ul>
+      <li><b>‘좋다’만 불규칙:</b> {いい}는 바뀔 때 {よ}로 돌아가요. {よくない}(안 좋다), {よかった}(좋았다·다행이다).</li>
+      <li><b>가짜 い형용사:</b> {きれい}와 {嫌い/きらい}는 い로 끝나지만 な형용사예요. {きれいな}가 맞아요.</li>
+      <li>い형용사 과거에 {でした}를 붙이지 않아요. {おいしかったです}가 맞아요.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="k-want" data-name="12. 부탁·바람·가능">
+  <h2>12. 주세요 · 하고 싶어요 · 할 수 있어요</h2>
+  <p class="lead">여행에서 제일 많이 쓰는 틀이에요. 빈칸에 단어만 갈아 끼우세요.</p>
+  <div class="grid2">
+    <div class="note"><table>
+      <tr><th>틀</th><th>뜻</th></tr>
+      <tr><td>[물건] + {を} {ください}</td><td>~ 주세요</td></tr>
+      <tr><td>[물건·서비스] + {お願いします/おねがいします}</td><td>~ 부탁해요 (자리, 계산, 택시에도)</td></tr>
+      <tr><td>[ます 뗀 동사] + {たいです}</td><td>~하고 싶어요</td></tr>
+      <tr><td>[물건] + {が} {欲しいです/ほしいです}</td><td>~ 갖고 싶어요</td></tr>
+      <tr><td>[명사] + {できますか}</td><td>~ 돼요? 할 수 있어요?</td></tr>
+    </table>
+    <h3>‘할 수 있다’ 만들기</h3>
+    <p>1그룹은 う단을 <b>え단 + {る}</b>로 바꿔요. {読む/よむ} → {読める/よめる}. 2그룹은 {る}를 떼고 {られる}를 붙여요. {食べる/たべる} → {食べられる/たべられる}. {する}는 {できる}예요.</p></div>
+    <div class="sents">
+これ/이것 ^を/을 =ください/주세요|이거 주세요.
+浅草/あさくさ/아사쿠사 ^に/에 !行きたいです/いきたいです/가고_싶어요|아사쿠사에 가고 싶어요.
+カード/카드 ^は/는 !使えますか/つかえますか/쓸_수_있어요?|카드 쓸 수 있어요?
+    </div>
+  </div>
+</section>
+
+<section id="k-count" data-name="13. 숫자와 세는 말">
+  <h2>13. 숫자와 세는 말</h2>
+  <p class="lead">물건을 셀 때 막히면 ‘하나, 둘’에 해당하는 {一つ/ひとつ}, {二つ/ふたつ}만 써도 통해요.</p>
+  <div class="grid2">
+    <div class="note"><table>
+      <tr><th>대상</th><th>1</th><th>2</th><th>3</th></tr>
+      <tr><td>물건 아무거나</td><td>{一つ/ひとつ}</td><td>{二つ/ふたつ}</td><td>{三つ/みっつ}</td></tr>
+      <tr><td>사람</td><td><mark>{一人/ひとり}</mark></td><td><mark>{二人/ふたり}</mark></td><td>{三人/さんにん}</td></tr>
+      <tr><td>표·종이·접시</td><td>{一枚/いちまい}</td><td>{二枚/にまい}</td><td>{三枚/さんまい}</td></tr>
+      <tr><td>병·우산</td><td><mark>{一本/いっぽん}</mark></td><td>{二本/にほん}</td><td><mark>{三本/さんぼん}</mark></td></tr>
+      <tr><td>잔</td><td><mark>{一杯/いっぱい}</mark></td><td>{二杯/にはい}</td><td><mark>{三杯/さんばい}</mark></td></tr>
+    </table></div>
+    <div class="note">
+      <h3>가격과 시간에서 조심할 숫자</h3>
+      <table>
+        <tr><td>300 · 600 · 800</td><td>{三百/さんびゃく} · {六百/ろっぴゃく} · {八百/はっぴゃく}</td></tr>
+        <tr><td>3000 · 8000</td><td>{三千/さんぜん} · {八千/はっせん}</td></tr>
+        <tr><td>만</td><td>{一万/いちまん} (‘일만’처럼 1을 꼭 말해요)</td></tr>
+        <tr><td>4시 · 7시 · 9시</td><td>{四時/よじ} · {七時/しちじ} · {九時/くじ}</td></tr>
+      </table>
+      <p>1,980엔은 {千/せん} + {九百/きゅうひゃく} + {八十/はちじゅう} + {円/えん}이에요.</p>
+    </div>
+  </div>
+</section>
+
+<section id="k-shop" data-name="14. 점원의 존댓말">
+  <h2>14. 점원이 쓰는 존댓말 알아듣기</h2>
+  <p class="lead">직접 말할 필요는 없어요. 알아듣고 네, 아니요만 하면 돼요.</p>
+  <div class="note"><div class="scroll"><table>
+    <tr><th>들리는 말</th><th>뜻</th><th>대답</th></tr>
+    <tr><td>{何名様ですか/なんめいさまですか}</td><td>몇 분이세요?</td><td>{二人です/ふたりです} 두 명이요</td></tr>
+    <tr><td>{ご注文は/ごちゅうもん.は}</td><td>주문하시겠어요?</td><td>{これをください} 이거 주세요</td></tr>
+    <tr><td>{以上でよろしいですか/いじょうでよろしいですか}</td><td>이게 다인가요?</td><td>{はい} 네</td></tr>
+    <tr><td>{袋はご利用ですか/ふくろ.はごりようですか}</td><td>봉투 필요하세요?</td><td>{大丈夫です/だいじょうぶです} 괜찮아요 (사양)</td></tr>
+    <tr><td>{店内でお召し上がりですか/てんないでおめしあがりですか}</td><td>드시고 가세요?</td><td>{持ち帰りで/もちかえりで} 포장이요</td></tr>
+    <tr><td>{少々お待ちください/しょうしょうおまちください}</td><td>잠시만 기다려 주세요</td><td>{はい} 네</td></tr>
+    <tr><td>{ポイントカードはお持ちですか/ポイントカード.はおもちですか}</td><td>포인트 카드 있으세요?</td><td>{ないです} 없어요</td></tr>
+  </table></div>
+  <p>단어 앞의 {お}와 {ご}는 공손하게 만드는 장식이에요. 떼면 아는 단어가 나와요. {お水/おみず}는 물, {ご飯/ごはん}은 밥이에요.</p></div>
+</section>
+
+<section id="k-end" data-name="15. ね·よ·か와 반말">
+  <h2>15. 문장 끝 한 글자: ね · よ · か</h2>
+  <p class="lead">같은 문장도 끝 글자에 따라 느낌이 달라져요.</p>
+  <div class="grid2">
+    <div class="sents">
+*おいしいです/맛있어요 =ね/그렇죠|맛있네요.|상대도 그렇게 느낄 때 공감을 구해요.
+*おいしいです/맛있어요 =よ/알려_줄게요|맛있어요!|상대가 모르는 것을 알려 줘요.
+*おいしいです/맛있어요 =か/까|맛있어요?|질문이에요. 물음표를 안 써도 돼요.
+    </div>
+    <div class="note">
+      <h3>존댓말과 반말</h3>
+      <p>처음 만난 사람에게는 {です}와 {ます}를 쓰면 안전해요. 반말은 사전에 나오는 모양 그대로예요.</p>
+      <table>
+        <tr><th>존댓말</th><th>반말</th></tr>
+        <tr><td>{行きます/いきます}</td><td>{行く/いく} 가</td></tr>
+        <tr><td>{行きません/いきません}</td><td>{行かない/いかない} 안 가</td></tr>
+        <tr><td>{行きました/いきました}</td><td>{行った/いった} 갔어</td></tr>
+        <tr><td>{行きましょう/いきましょう}</td><td>{行こう/いこう} 가자</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="k-kanji" data-name="16. 한자 읽기">
+  <h2>16. 한자는 왜 읽는 법이 여러 개일까</h2>
+  <p class="lead">중국에서 들어온 소리(음독)와 원래 있던 일본말(훈독)을 한 글자에 같이 쓰기 때문이에요.</p>
+  <div class="grid2">
+    <div class="note"><table>
+      <tr><th>한자</th><th>훈독: 혼자 쓸 때</th><th>음독: 한자끼리 붙을 때</th></tr>
+      <tr><td lang="ja" class="jp">水</td><td>{水/みず} 물</td><td>{水族館/すいぞくかん} 수족관</td></tr>
+      <tr><td lang="ja" class="jp">人</td><td>{人/ひと} 사람</td><td>{人気/にんき} 인기</td></tr>
+      <tr><td lang="ja" class="jp">山</td><td>{山/やま} 산</td><td>{富士山/ふじさん} 후지산</td></tr>
+      <tr><td lang="ja" class="jp">食</td><td>{食べる/たべる} 먹다</td><td>{食堂/しょくどう} 식당</td></tr>
+    </table></div>
+    <div class="note"><h3>한국인에게 유리한 점</h3><ul>
+      <li>음독은 한국 한자음과 닮았어요. {温度/おんど} 온도, {無理/むり} 무리, {約束/やくそく} 약속.</li>
+      <li>한국어 받침 ㄱ은 {く}·{き}, ㄹ은 {つ}·{ち}로 바뀌는 일이 많아요. {学/がく} 학, {出発/しゅっぱつ} 출발.</li>
+      <li>받침 ㅇ은 대개 긴 모음이 돼요. {東京/とうきょう} 동경, {空港/くうこう} 공항.</li>
+    </ul></div>
+  </div>
+</section>
+</div>
+<p id="none" class="wrap" hidden>찾는 말이 없어요. 더 짧게 검색해 보세요.</p>
 </main>
 
 <footer>
   <div class="wrap">한글 발음은 소리를 떠올리기 위한 근사치예요. 정확한 소리는 꼭 귀로 들으며 익히세요. 히라가나는 손글씨에 가까운 교과서체라 き·さ·り의 획이 떨어져 있어요. 다른 글꼴에서는 이어져 보이기도 해요.</div>
 </footer>
+
+<!-- 단어: 가나,한자,뜻 (한자가 없으면 가나,뜻) -->
+<script type="text/plain" id="d-words">
+# greet 인사·기본 표현
+おはようございます,안녕하세요 (아침);おはよう,안녕 (아침);こんにち.は,안녕하세요 (낮);こんばん.は,안녕하세요 (저녁);おやすみなさい,안녕히 주무세요;さようなら,안녕히 가세요 (긴 이별);またね,또 봐;じゃあね,그럼 안녕;また'あした,また明日,내일 봐요
+はじめまして,初めまして,처음 뵙겠습니다;よろしくおねがいします,よろしくお願いします,잘 부탁드립니다;ありがとうございます,감사합니다;ありがとう,고마워;どういたしまして,천만에요;すみません,실례합니다·죄송합니다;ごめんなさい,미안합니다;しつれいします,失礼します,실례하겠습니다
+いただきます,잘 먹겠습니다;ごちそうさまでした,잘 먹었습니다;ただいま,다녀왔습니다;おかえりなさい,お帰りなさい,어서 와요 (집에서);いってきます,行ってきます,다녀오겠습니다;いってらっしゃい,行ってらっしゃい,다녀오세요;おひさしぶりです,お久しぶりです,오랜만이에요;おつかれさまでした,お疲れ様でした,수고하셨습니다;おめでとうございます,축하합니다;いらっしゃいませ,어서 오세요 (가게);おねがいします,お願いします,부탁합니다;どうぞ,여기요·그러세요
+# reply 대답·맞장구
+はい,네;いいえ,아니요;うん,응;ううん,아니 (반말);そうです,그래요;そうですか,그래요?·그렇군요;ちがいます,違います,아니에요·달라요;わかりました,分かりました,알겠습니다;わかりません,分かりません,모르겠습니다;しりません,知りません,몰라요 (정보가 없음);だいじょうぶです,大丈夫です,괜찮아요;けっこうです,結構です,됐습니다 (사양);もちろん,물론;なるほど,그렇구나;ほんとう,本当,정말;うそ,嘘,거짓말;たぶん,多分,아마;いいですよ,좋아요·그러세요;だめです,안 돼요;むりです,無理です,무리예요·못 해요;もういちど,もう一度,한 번 더;ちょっと,좀·잠깐
+# people 사람·가족
+ひと,人,사람;おとこ,男,남자;おんな,女,여자;おとな,大人,어른;こども,子供,어린이;あかちゃん,赤ちゃん,아기;ともだち,友達,친구;こいびと,恋人,애인;かれし,彼氏,남자 친구;かのじょ,彼女,여자 친구·그녀;かぞく,家族,가족;りょうしん,両親,부모님
+ちち,父,(우리) 아버지;はは,母,(우리) 어머니;おとうさん,お父さん,아버지;おかあさん,お母さん,어머니;あに,兄,(우리) 형·오빠;あね,姉,(우리) 누나·언니;おにいさん,お兄さん,형·오빠;おねえさん,お姉さん,누나·언니;おとうと,弟,남동생;いもうと,妹,여동생;きょうだい,兄弟,형제;おじいさん,할아버지;おばあさん,할머니;おじさん,아저씨·삼촌;おばさん,아주머니·이모·고모
+おっと,夫,남편;つま,妻,아내;むすこ,息子,아들;むすめ,娘,딸;まご,孫,손주;がくせい,学生,학생;せんせい,先生,선생님;かいしゃいん,会社員,회사원;てんいん,店員,점원;いしゃ,医者,의사;けいさつかん,警察官,경찰관;うんてんしゅ,運転手,운전기사;かんこうきゃく,観光客,관광객;おきゃくさま,お客様,손님
+# this 나·너·이것·저것
+わたし,私,나·저;ぼく,僕,나 (남자);おれ,俺,나 (남자·거친 말);あなた,당신;かれ,彼,그;わたしたち,私達,우리;みなさん,皆さん,여러분;だれか,誰か,누군가;これ,이것;それ,그것;あれ,저것;この,이;その,그;あの,저;ここ,여기;そこ,거기;あそこ,저기;こちら,이쪽;そちら,그쪽;あちら,저쪽;こんな,이런;そんな,그런;ぜんぶ,全部,전부;もの,物,물건;こと,事,일·것
+# question 묻는 말
+なに,何,무엇;なん,何,무엇 (です 앞);だれ,誰,누구;どなた,누구 (정중);どこ,어디;どちら,어느 쪽;いつ,언제;なぜ,왜;どうして,왜·어째서;どう,어떻게;どうやって,어떤 방법으로;どれ,어느 것;どの,어느;どんな,어떤;いくら,얼마;いくつ,몇 개·몇 살;なんじ,何時,몇 시;なんにん,何人,몇 명;なんばん,何番,몇 번;なんがい,何階,몇 층;なんようび,何曜日,무슨 요일;どのくらい,어느 정도
+# number 숫자
+ゼロ,0;いち,一,1;に,二,2;さん,三,3;よん,四,4;ご,五,5;ろく,六,6;なな,七,7;はち,八,8;きゅう,九,9;じゅう,十,10;じゅういち,十一,11;にじゅう,二十,20;さんじゅう,三十,30;よんじゅう,四十,40;ごじゅう,五十,50;ひゃく,百,100;さんびゃく,三百,300;ろっぴゃく,六百,600;はっぴゃく,八百,800;せん,千,1000;さんぜん,三千,3000;はっせん,八千,8000;いちまん,一万,1만;じゅうまん,十万,10만;ひゃくまん,百万,100만;はんぶん,半分,절반;ばんごう,番号,번호
+# count 세는 말
+ひとつ,一つ,한 개;ふたつ,二つ,두 개;みっつ,三つ,세 개;よっつ,四つ,네 개;いつつ,五つ,다섯 개;むっつ,六つ,여섯 개;ななつ,七つ,일곱 개;やっつ,八つ,여덟 개;ここのつ,九つ,아홉 개;とお,十,열 개;ひとり,一人,한 명;ふたり,二人,두 명;さんにん,三人,세 명;よにん,四人,네 명;いちまい,一枚,한 장 (표·종이·옷);にまい,二枚,두 장;いっぽん,一本,한 병·한 자루;にほん,二本,두 병·두 자루;いっぱい,一杯,한 잔;にはい,二杯,두 잔;いっこ,一個,한 개 (작은 것);にこ,二個,두 개 (작은 것);いっかい,一回,한 번;にかい,二回,두 번;いっさつ,一冊,한 권;いちだい,一台,한 대;いっぴき,一匹,한 마리;いっさい,一歳,한 살;はたち,二十歳,스무 살;いちにんまえ,一人前,1인분
+# time 시간·때
+いま,今,지금;じかん,時間,시간;いちじ,一時,1시;よじ,四時,4시;しちじ,七時,7시;くじ,九時,9시;いっぷん,一分,1분;ごふん,五分,5분;じゅっぷん,十分,10분;はん,半,반 (30분);いちじかん,一時間,한 시간;ごぜん,午前,오전;ごご,午後,오후;あさ,朝,아침;ひる,昼,낮;ゆうがた,夕方,저녁 무렵;よる,夜,밤;よなか,夜中,한밤중;けさ,今朝,오늘 아침;こんばん,今晩,오늘 밤;きょう,今日,오늘;あした,明日,내일;あさって,明後日,모레;きのう,昨日,어제;おととい,一昨日,그저께;まいにち,毎日,매일;まえ,前,전·앞;あと,後,나중·뒤;さいしょ,最初,처음;さいご,最後,마지막;さっき,아까;こんど,今度,이번·다음번
+# date 요일·날짜
+げつようび,月曜日,월요일;かようび,火曜日,화요일;すいようび,水曜日,수요일;もくようび,木曜日,목요일;きんようび,金曜日,금요일;どようび,土曜日,토요일;にちようび,日曜日,일요일;へいじつ,平日,평일;しゅうまつ,週末,주말;きゅうじつ,休日,휴일;ついたち,一日,1일 (날짜);ふつか,二日,2일;みっか,三日,3일;よっか,四日,4일;いつか,五日,5일;むいか,六日,6일;なのか,七日,7일;ようか,八日,8일;ここのか,九日,9일;とおか,十日,10일;はつか,二十日,20일
+いちがつ,一月,1월;しがつ,四月,4월;しちがつ,七月,7월;くがつ,九月,9월;じゅうにがつ,十二月,12월;こんしゅう,今週,이번 주;らいしゅう,来週,다음 주;せんしゅう,先週,지난주;こんげつ,今月,이번 달;らいげつ,来月,다음 달;せんげつ,先月,지난달;ことし,今年,올해;らいねん,来年,내년;きょねん,去年,작년;たんじょうび,誕生日,생일;おしょうがつ,お正月,설날;クリスマス,크리스마스;やすみ,休み,휴일·쉬는 날
+# weather 날씨·계절
+てんき,天気,날씨;てんきよほう,天気予報,일기 예보;はれ,晴れ,맑음;くもり,曇り,흐림;あめ,雨,비;おおあめ,大雨,큰비;ゆき,雪,눈;かぜ,風,바람;かみなり,雷,천둥;たいふう,台風,태풍;きり,霧,안개;にじ,虹,무지개;きおん,気温,기온;しつど,湿度,습도;はる,春,봄;なつ,夏,여름;あき,秋,가을;ふゆ,冬,겨울;きせつ,季節,계절;つゆ,梅雨,장마;さくら,桜,벚꽃;もみじ,紅葉,단풍
+# place-word 방향·위치
+みぎ,右,오른쪽;ひだり,左,왼쪽;うえ,上,위;した,下,아래;なか,中,안;そと,外,밖;うしろ,後ろ,뒤;となり,隣,옆·이웃;よこ,横,옆·가로;ちかく,近く,근처;むかい,向かい,맞은편;あいだ,間,사이;まんなか,真ん中,한가운데;かど,角,모퉁이;ひがし,東,동쪽;にし,西,서쪽;みなみ,南,남쪽;きた,北,북쪽;まっすぐ,똑바로;つきあたり,突き当たり,막다른 곳;いりぐち,入口,입구;でぐち,出口,출구;ばしょ,場所,장소
+# transport 교통·길
+でんしゃ,電車,전철;ちかてつ,地下鉄,지하철;しんかんせん,新幹線,신칸센;バス,버스;タクシー,택시;じてんしゃ,自転車,자전거;くるま,車,자동차;レンタカー,렌터카;ふね,船,배;えき,駅,역;バスてい,バス停,버스 정류장;ホーム,승강장;かいさつ,改札,개찰구;きっぷ,切符,표;きっぷ'うりば,切符売り場,매표소;かたみち,片道,편도;おうふく,往復,왕복;うんちん,運賃,운임;のりかえ,乗り換え,환승;しゅうでん,終電,막차;しはつ,始発,첫차;きゅうこう,急行,급행;かくえきていしゃ,各駅停車,완행 (모든 역 정차);とっきゅう,特急,특급
+していせき,指定席,지정석;じゆうせき,自由席,자유석;まどがわ,窓側,창가 쪽;つうろがわ,通路側,통로 쪽;こうつうカード,交通カード,교통 카드;チャージ,충전;えきいん,駅員,역무원;みち,道,길;どうろ,道路,도로;しんごう,信号,신호등;こうさてん,交差点,교차로;おうだんほどう,横断歩道,횡단보도;はし,橋,다리;ちず,地図,지도;ちゅうしゃじょう,駐車場,주차장;ガソリンスタンド,주유소;じゅうたい,渋滞,교통 체증
+# airport 공항·비행기
+くうこう,空港,공항;ひこうき,飛行機,비행기;パスポート,여권;ビザ,비자;こうくうけん,航空券,항공권;とうじょうけん,搭乗券,탑승권;とうじょうぐち,搭乗口,탑승구;しゅっぱつ,出発,출발;とうちゃく,到着,도착;ちえん,遅延,지연;けっこう,欠航,결항;にゅうこくしんさ,入国審査,입국 심사;ぜいかん,税関,세관;にもつ,荷物,짐;てにもつ,手荷物,수하물;スーツケース,여행 가방;めんぜいてん,免税店,면세점;りょうがえ,両替,환전;こくさいせん,国際線,국제선;こくないせん,国内線,국내선;せき,席,자리;シートベルト,안전벨트;もうふ,毛布,담요;かんこう,観光,관광;しょくぎょう,職業,직업;たいざい,滞在,체류
+# hotel 숙소
+ホテル,호텔;りょかん,旅館,료칸 (전통 여관);よやく,予約,예약;フロント,프런트;チェックイン,체크인;チェックアウト,체크아웃;へや,部屋,방;シングル,싱글룸;ツイン,트윈룸;わしつ,和室,다다미방;かぎ,鍵,열쇠;カードキー,카드 키;エレベーター,엘리베이터;エスカレーター,에스컬레이터;かいだん,階段,계단;ロビー,로비;いっぱく,一泊,1박;にはく,二泊,2박;ちょうしょくつき,朝食付き,조식 포함;おんせん,温泉,온천;だいよくじょう,大浴場,대욕장;ろてんぶろ,露天風呂,노천탕;ゆかた,浴衣,유카타;シーツ,시트;まくら,枕,베개;ふとん,布団,이불;だんぼう,暖房,난방;れいぼう,冷房,냉방;エアコン,에어컨;じゅうしょ,住所,주소
+# restaurant 식당에서
+レストラン,레스토랑;しょくどう,食堂,식당;いざかや,居酒屋,이자카야·선술집;きっさてん,喫茶店,찻집;やたい,屋台,포장마차;メニュー,메뉴;ちゅうもん,注文,주문;おすすめ,추천;ていしょく,定食,정식;セット,세트;たんぴん,単品,단품;おおもり,大盛り,곱빼기;おかわり,리필·한 그릇 더;たべほうだい,食べ放題,무한 리필·뷔페;のみほうだい,飲み放題,술·음료 무제한;おとおし,お通し,기본 안주 (유료);きんえんせき,禁煙席,금연석;まんせき,満席,만석;ぎょうれつ,行列,줄;しょっけん,食券,식권;かいけい,会計,계산;べつべつ,別々,따로따로;もちかえり,持ち帰り,포장
+はし,箸,젓가락;スプーン,숟가락;フォーク,포크;ナイフ,나이프;おさら,お皿,접시;コップ,컵;おしぼり,물수건;あさごはん,朝ご飯,아침밥;ひるごはん,昼ご飯,점심밥;ばんごはん,晩ご飯,저녁밥;たべもの,食べ物,음식;のみもの,飲み物,마실 것
+# taste 맛·양념
+あじ,味,맛;あまい,甘い,달다;からい,辛い,맵다;しょっぱい,짜다;すっぱい,酸っぱい,시다;にがい,苦い,쓰다;おいしい,美味しい,맛있다;まずい,맛없다;うまい,맛있다 (편한 말);こい,濃い,진하다;うすい,薄い,연하다·얇다;あぶらっこい,脂っこい,느끼하다;さっぱり,담백·개운하게;しお,塩,소금;さとう,砂糖,설탕;しょうゆ,醤油,간장;みそ,味噌,된장;す,酢,식초;こしょう,胡椒,후추;とうがらし,唐辛子,고추;わさび,와사비;からし,겨자;あぶら,油,기름;ソース,소스;マヨネーズ,마요네즈;ケチャップ,케첩;たれ,양념장;におい,匂い,냄새
+# dish 일본 음식
+ごはん,ご飯,밥;みそしる,味噌汁,된장국;すし,寿司,초밥;さしみ,刺身,회;ラーメン,라면;うどん,우동;そば,蕎麦,메밀국수;てんぷら,天ぷら,튀김;とんかつ,돈가스;カツどん,カツ丼,가쓰동;ぎゅうどん,牛丼,소고기덮밥;おやこどん,親子丼,닭고기 달걀 덮밥;てんどん,天丼,튀김덮밥;うなぎ,鰻,장어;カレーライス,카레라이스;オムライス,오므라이스;ハンバーグ,함박스테이크;から'あげ,唐揚げ,닭튀김;やきとり,焼き鳥,닭꼬치;やきにく,焼肉,고기구이;おこのみやき,お好み焼き,오코노미야키;たこやき,たこ焼き,다코야키;やきそば,焼きそば,볶음면;ぎょうざ,餃子,군만두;おにぎり,주먹밥;べんとう,弁当,도시락;しゃぶしゃぶ,샤부샤부;すきやき,すき焼き,스키야키;なべ,鍋,전골·냄비;おでん,오뎅 (어묵탕);えだまめ,枝豆,풋콩;とうふ,豆腐,두부;なっとう,納豆,낫토;つけもの,漬物,절임 채소
+# meat 고기·해산물
+にく,肉,고기;ぎゅうにく,牛肉,소고기;ぶたにく,豚肉,돼지고기;とりにく,鶏肉,닭고기;ひきにく,ひき肉,다진 고기;カルビ,갈비;タン,우설 (소 혀);ホルモン,곱창;ハム,햄;ソーセージ,소시지;ベーコン,베이컨;たまご,卵,달걀;さかな,魚,생선;まぐろ,鮪,참치;サーモン,연어;さば,鯖,고등어;たい,鯛,도미;いか,烏賊,오징어;たこ,蛸,문어;えび,海老,새우;かに,蟹,게;かい,貝,조개;ほたて,帆立,가리비;かき,牡蠣,굴;うに,성게알;いくら,연어알;のり,海苔,김;わかめ,미역;アレルギー,알레르기
+# vegetable 채소
+やさい,野菜,채소;たまねぎ,玉ねぎ,양파;ねぎ,파;にんじん,人参,당근;じゃがいも,감자;さつまいも,고구마;だいこん,大根,무;はくさい,白菜,배추;キャベツ,양배추;レタス,상추;きゅうり,오이;トマト,토마토;なす,가지;かぼちゃ,호박;ピーマン,피망;ほうれんそう,ほうれん草,시금치;もやし,콩나물·숙주;とうもろこし,옥수수;きのこ,버섯;しいたけ,표고버섯;にんにく,마늘;しょうが,生姜,생강;まめ,豆,콩;ブロッコリー,브로콜리;サラダ,샐러드
+# fruit 과일
+くだもの,果物,과일;りんご,사과;みかん,귤;オレンジ,오렌지;いちご,苺,딸기;ぶどう,葡萄,포도;もも,桃,복숭아;なし,梨,배;かき,柿,감;すいか,西瓜,수박;メロン,멜론;バナナ,바나나;パイナップル,파인애플;キウイ,키위;レモン,레몬;ゆず,柚子,유자;さくらんぼ,체리;ブルーベリー,블루베리;マンゴー,망고;グレープフルーツ,자몽;うめ,梅,매실;くり,栗,밤;いちじく,무화과;ざくろ,석류
+# drink 음료·술
+みず,水,물;おひや,お冷,찬물 (식당에서);おゆ,お湯,뜨거운 물;こおり,氷,얼음;おちゃ,お茶,차;りょくちゃ,緑茶,녹차;むぎちゃ,麦茶,보리차;ウーロンちゃ,ウーロン茶,우롱차;こうちゃ,紅茶,홍차;まっちゃ,抹茶,말차;コーヒー,커피;アイスコーヒー,아이스커피;ぎゅうにゅう,牛乳,우유;ミルクティー,밀크티;ジュース,주스;コーラ,콜라;たんさんすい,炭酸水,탄산수;おさけ,お酒,술;ビール,맥주;なまビール,生ビール,생맥주;にほんしゅ,日本酒,일본술 (사케);しょうちゅう,焼酎,소주;ハイボール,하이볼;ワイン,와인;うめしゅ,梅酒,매실주;ストロー,빨대;かんぱい,乾杯,건배
+# snack 간식·디저트
+おかし,お菓子,과자;おやつ,간식;デザート,디저트;ケーキ,케이크;アイスクリーム,아이스크림;ソフトクリーム,소프트아이스크림;かきごおり,かき氷,빙수;プリン,푸딩;ゼリー,젤리;チョコレート,초콜릿;あめ,飴,사탕;ガム,껌;クッキー,쿠키;ドーナツ,도넛;パン,빵;メロンパン,멜론빵;サンドイッチ,샌드위치;もち,餅,떡;だんご,団子,경단;だいふく,大福,찹쌀떡;たいやき,たい焼き,붕어빵;どらやき,どら焼き,도라야키 (팥 팬케이크);せんべい,煎餅,전병;カステラ,카스텔라;あんこ,팥소;クレープ,크레이프;ポテトチップス,감자칩
+# shop 가게·쇼핑
+みせ,店,가게;コンビニ,편의점;スーパー,슈퍼마켓;デパート,백화점;ひゃくえんショップ,百円ショップ,100엔 숍;ドラッグストア,드러그스토어;しょうてんがい,商店街,상점가;いちば,市場,시장;ほんや,本屋,서점;はなや,花屋,꽃집;パンや,パン屋,빵집;かいもの,買い物,쇼핑;おみやげ,お土産,기념품·선물;プレゼント,선물;しょうひん,商品,상품;ねだん,値段,가격;わりびき,割引,할인;セール,세일;はんがく,半額,반값;やす'うり,安売り,싸게 팖;むりょう,無料,무료;うりきれ,売り切れ,품절;ざいこ,在庫,재고;しんぴん,新品,새 상품;ちゅうこ,中古,중고;げんてい,限定,한정;にんき,人気,인기;サイズ,사이즈;しちゃく,試着,입어 보기;しちゃくしつ,試着室,탈의실;こうかん,交換,교환;へんぴん,返品,반품;ふくろ,袋,봉투;ギフトラッピング,선물 포장;えいぎょうじかん,営業時間,영업시간;ていきゅうび,定休日,정기 휴일
+# money 돈·계산
+おかね,お金,돈;えん,円,엔;ウォン,원;げんきん,現金,현금;クレジットカード,신용 카드;さつ,札,지폐;こぜに,小銭,잔돈·동전;おつり,お釣り,거스름돈;レジ,계산대;レシート,영수증;りょうしゅうしょ,領収書,영수증 (정식);ごうけい,合計,합계;ぜいきん,税金,세금;ぜいこみ,税込,세금 포함;ぜいぬき,税抜,세금 별도;めんぜい,免税,면세;てすうりょう,手数料,수수료;しはらい,支払い,지불;いっかつ,一括,일시불;さいふ,財布,지갑;ぎんこう,銀行,은행;エーティーエム,ATM,현금 인출기;あんしょうばんごう,暗証番号,비밀번호 (카드);サイン,서명
+# clothes 옷·잡화
+ふく,服,옷;うわぎ,上着,겉옷;シャツ,셔츠;ティーシャツ,Tシャツ,티셔츠;セーター,스웨터;コート,코트;ジャケット,재킷;ズボン,바지;ジーンズ,청바지;スカート,치마;ワンピース,원피스;したぎ,下着,속옷;パジャマ,잠옷;みずぎ,水着,수영복;きもの,着物,기모노;くつ,靴,신발;スニーカー,운동화;サンダル,샌들;スリッパ,슬리퍼;くつした,靴下,양말;ぼうし,帽子,모자;めがね,眼鏡,안경;サングラス,선글라스;とけい,時計,시계;ゆびわ,指輪,반지;ネックレス,목걸이;かばん,鞄,가방;リュック,배낭;かさ,傘,우산;ハンカチ,손수건;てぶくろ,手袋,장갑;マフラー,목도리;ベルト,벨트
+# bath 욕실·화장품
+トイレ,화장실;おてあらい,お手洗い,화장실 (정중);おふろ,お風呂,목욕·욕조;シャワー,샤워;せっけん,石鹸,비누;シャンプー,샴푸;リンス,린스;ボディソープ,보디 워시;タオル,수건;バスタオル,목욕 수건;はブラシ,歯ブラシ,칫솔;はみがきこ,歯磨き粉,치약;かみそり,면도기;ドライヤー,드라이어;くし,빗;かがみ,鏡,거울;トイレットペーパー,두루마리 휴지;ティッシュ,티슈;けしょうひん,化粧品,화장품;けしょうすい,化粧水,스킨·토너;ひやけどめ,日焼け止め,선크림;くちべに,口紅,립스틱;リップクリーム,립밤;こうすい,香水,향수;せいりようひん,生理用品,생리용품;せんざい,洗剤,세제;つめきり,爪切り,손톱깎이
+# color 색·모양·크기
+いろ,色,색;あか,赤,빨강;あお,青,파랑;きいろ,黄色,노랑;みどり,緑,초록;しろ,白,하양;くろ,黒,검정;ちゃいろ,茶色,갈색;むらさき,紫,보라;ピンク,분홍;はいいろ,灰色,회색;みずいろ,水色,하늘색;こんいろ,紺色,남색;きんいろ,金色,금색;ぎんいろ,銀色,은색;とうめい,透明,투명;かたち,形,모양;まる,丸,동그라미;さんかく,三角,세모;しかく,四角,네모;ほし,星,별;おおきさ,大きさ,크기;ながさ,長さ,길이;おもさ,重さ,무게
+# body 몸
+からだ,体,몸;あたま,頭,머리;かみ,髪,머리카락;かお,顔,얼굴;め,目,눈;みみ,耳,귀;はな,鼻,코;くち,口,입;くちびる,唇,입술;は,歯,이;した,舌,혀;のど,喉,목 (안쪽);くび,首,목;かた,肩,어깨;うで,腕,팔;ひじ,肘,팔꿈치;て,手,손;ゆび,指,손가락;つめ,爪,손발톱;むね,胸,가슴;おなか,お腹,배;せなか,背中,등;こし,腰,허리;おしり,お尻,엉덩이;あし,足,다리·발;ひざ,膝,무릎;ひふ,皮膚,피부;ほね,骨,뼈;ち,血,피;しんぞう,心臓,심장;い,胃,위 (장기)
+# sick 아플 때·약국
+びょういん,病院,병원;やっきょく,薬局,약국;くすり,薬,약;かぜ,風邪,감기;かぜぐすり,風邪薬,감기약;ねつ,熱,열;せき,咳,기침;はなみず,鼻水,콧물;くしゃみ,재채기;ずつう,頭痛,두통;ふくつう,腹痛,복통;はいた,歯痛,치통;げり,下痢,설사;べんぴ,便秘,변비;はきけ,吐き気,메스꺼움;めまい,어지러움;けが,怪我,상처·부상;やけど,火傷,화상;ねんざ,捻挫,삠·염좌;かゆみ,가려움;かふんしょう,花粉症,꽃가루 알레르기;いたみどめ,痛み止め,진통제;いぐすり,胃薬,위장약;めぐすり,目薬,안약;ばんそうこう,絆創膏,반창고;しっぷ,湿布,파스;マスク,마스크;たいおんけい,体温計,체온계;ほけん,保険,보험;ちゅうしゃ,注射,주사;しょくぜん,食前,식전;しょくご,食後,식후
+# emergency 긴급·분실
+たすけて,助けて,도와줘요;あぶない,危ない,위험해;どろぼう,泥棒,도둑;スリ,소매치기;かじ,火事,불·화재;じしん,地震,지진;つなみ,津波,쓰나미;じこ,事故,사고;きゅうきゅうしゃ,救急車,구급차;しょうぼうしゃ,消防車,소방차;パトカー,경찰차;けいさつ,警察,경찰;こうばん,交番,파출소;ひなん,避難,대피;ひじょうぐち,非常口,비상구;まいご,迷子,길 잃은 아이;おとしもの,落とし物,떨어뜨린 물건;わすれもの,忘れ物,두고 온 물건;ふんしつ,紛失,분실;たいしかん,大使館,대사관;つうやく,通訳,통역;れんらくさき,連絡先,연락처
+# sign 표지판 글자
+えいぎょうちゅう,営業中,영업 중;じゅんびちゅう,準備中,준비 중;へいてん,閉店,폐점;かいてん,開店,개점;ほんじつ,本日,오늘 (안내문);おす,押,미시오;ひく,引,당기시오;たちいりきんし,立入禁止,출입 금지;きんえん,禁煙,금연;きつえんじょ,喫煙所,흡연 장소;さつえいきんし,撮影禁止,촬영 금지;ちゅうい,注意,주의;きけん,危険,위험;こしょうちゅう,故障中,고장;しようちゅう,使用中,사용 중;あき,空き,비어 있음;うけつけ,受付,접수처;あんないじょ,案内所,안내소;とまれ,止まれ,멈춤;ゆうりょう,有料,유료;じょうえい,上映,상영;かんけいしゃいがい,関係者以外,관계자 외;じどう,自動,자동;てどう,手動,수동;おとこゆ,男湯,남탕;おんなゆ,女湯,여탕;もえるゴミ,燃えるゴミ,타는 쓰레기;ペットボトル,페트병
+# building 건물·장소
+たてもの,建物,건물;ビル,빌딩;こうえん,公園,공원;としょかん,図書館,도서관;えいがかん,映画館,영화관;ゆうびんきょく,郵便局,우체국;しやくしょ,市役所,시청;きょうかい,教会,교회;だいがく,大学,대학교;がっこう,学校,학교;かいしゃ,会社,회사;じむしょ,事務所,사무소;こうじょう,工場,공장;ひろば,広場,광장;ちか,地下,지하;おくじょう,屋上,옥상;いっかい,一階,1층;まち,町,동네·마을;とかい,都会,도시;いなか,田舎,시골;くに,国,나라;せかい,世界,세계;コインランドリー,빨래방;コインロッカー,물품 보관함;ネットカフェ,PC방;びよういん,美容院,미용실
+# tour 관광·문화
+りょこう,旅行,여행;がいこく,外国,외국;がいこくじん,外国人,외국인;ツアー,투어;ガイド,가이드;パンフレット,팸플릿;にゅうじょうりょう,入場料,입장료;チケット,티켓;おてら,お寺,절;じんじゃ,神社,신사;とりい,鳥居,도리이 (신사 문);おしろ,お城,성;はくぶつかん,博物館,박물관;びじゅつかん,美術館,미술관;どうぶつえん,動物園,동물원;すいぞくかん,水族館,수족관;ゆうえんち,遊園地,놀이공원;てんぼうだい,展望台,전망대;けしき,景色,경치;やけい,夜景,야경;まつり,祭り,축제;はなび,花火,불꽃놀이;はなみ,花見,꽃구경;しゃしん,写真,사진;おみくじ,운세 뽑기;おまもり,お守り,부적;でんとう,伝統,전통;ぶんか,文化,문화;れきし,歴史,역사;すもう,相撲,스모;かぶき,歌舞伎,가부키;にんじゃ,忍者,닌자;さむらい,侍,사무라이;せかいいさん,世界遺産,세계 유산;めいしょ,名所,명소
+# nature 자연·동물
+やま,山,산;うみ,海,바다;かわ,川,강;みず'うみ,湖,호수;しま,島,섬;もり,森,숲;そら,空,하늘;たいよう,太陽,태양;つき,月,달;くも,雲,구름;き,木,나무;はな,花,꽃;くさ,草,풀;いし,石,돌;すなはま,砂浜,모래사장;どうぶつ,動物,동물;いぬ,犬,개;ねこ,猫,고양이;とり,鳥,새;うま,馬,말;うし,牛,소;ぶた,豚,돼지;さる,猿,원숭이;しか,鹿,사슴;くま,熊,곰;うさぎ,兎,토끼;きつね,狐,여우;たぬき,狸,너구리;パンダ,판다;ペンギン,펭귄;むし,虫,벌레;か,蚊,모기;カラス,烏,까마귀
+# home 집·생활용품
+いえ,家,집;うち,家,우리 집;ドア,문;まど,窓,창문;かべ,壁,벽;ゆか,床,바닥;だいどころ,台所,부엌;いす,椅子,의자;つくえ,机,책상;テーブル,테이블;ベッド,침대;ソファー,소파;たたみ,畳,다다미;カーテン,커튼;れいぞうこ,冷蔵庫,냉장고;せんたくき,洗濯機,세탁기;でんしレンジ,電子レンジ,전자레인지;そうじき,掃除機,청소기;テレビ,텔레비전;でんき,電気,전기·불;せんたく,洗濯,빨래;そうじ,掃除,청소;りょうり,料理,요리;ゴミばこ,ゴミ箱,쓰레기통;はさみ,가위;かみ,紙,종이;ペン,펜;えんぴつ,鉛筆,연필;ノート,공책;てがみ,手紙,편지;はがき,葉書,엽서;きって,切手,우표;はこ,箱,상자;でんち,電池,건전지;たばこ,담배;ライター,라이터
+# digital 전화·인터넷
+でんわ,電話,전화;でんわばんごう,電話番号,전화번호;スマホ,스마트폰;けいたいでんわ,携帯電話,휴대 전화;じゅうでん,充電,충전;じゅうでんき,充電器,충전기;モバイルバッテリー,보조 배터리;ケーブル,케이블;コンセント,콘센트;へんかんプラグ,変換プラグ,변환 어댑터;シムカード,SIMカード,유심 카드;インターネット,인터넷;ワイファイ,Wi-Fi,와이파이;パスワード,비밀번호;メール,메일;アプリ,앱;パソコン,컴퓨터;カメラ,카메라;イヤホン,이어폰;がめん,画面,화면;どうが,動画,동영상;じどり,自撮り,셀카;ほんやく,翻訳,번역;けんさく,検索,검색;とうろく,登録,등록;メッセージ,메시지;キューアールコード,QRコード,QR 코드
+# hobby 취미·놀이
+しゅみ,趣味,취미;おんがく,音楽,음악;うた,歌,노래;えいが,映画,영화;アニメ,애니메이션;まんが,漫画,만화;ゲーム,게임;ゲームセンター,오락실;ガチャガチャ,캡슐 뽑기;クレーンゲーム,인형 뽑기;カラオケ,노래방;ほん,本,책;しょうせつ,小説,소설;どくしょ,読書,독서;え,絵,그림;おどり,踊り,춤;ダンス,댄스;コンサート,콘서트;スポーツ,스포츠;うんどう,運動,운동;さんぽ,散歩,산책;やきゅう,野球,야구;サッカー,축구;バスケットボール,농구;テニス,테니스;すいえい,水泳,수영;スキー,스키;スノーボード,스노보드;とざん,登山,등산;つり,釣り,낚시;キャンプ,캠핑;ぬいぐるみ,봉제 인형;おもちゃ,장난감
+# study 학교·일·말
+しごと,仕事,일;アルバイト,아르바이트;かいぎ,会議,회의;めいし,名刺,명함;しゅっちょう,出張,출장;べんきょう,勉強,공부;じゅぎょう,授業,수업;しゅくだい,宿題,숙제;しけん,試験,시험;しつもん,質問,질문;こたえ,答え,답;もんだい,問題,문제;れんしゅう,練習,연습;ことば,言葉,말;たんご,単語,단어;ぶん,文,문장;ぶんぽう,文法,문법;はつおん,発音,발음;かんじ,漢字,한자;ひらがな,平仮名,히라가나;カタカナ,片仮名,가타카나;じ,字,글자;いみ,意味,뜻;じしょ,辞書,사전;なまえ,名前,이름;みょうじ,名字,성씨;ねんれい,年齢,나이;せいねんがっぴ,生年月日,생년월일;やくそく,約束,약속;けいけん,経験,경험;りゆう,理由,이유;ほうほう,方法,방법;ニュース,뉴스;しんぶん,新聞,신문
+# country 나라·언어·지명
+かんこく,韓国,한국;にっぽん,日本,일본 (힘준 말);ちゅうごく,中国,중국;たいわん,台湾,대만;アメリカ,미국;イギリス,영국;フランス,프랑스;ドイツ,독일;かんこくじん,韓国人,한국인;にほんじん,日本人,일본인;かんこくご,韓国語,한국어;にほんご,日本語,일본어;えいご,英語,영어;ちゅうごくご,中国語,중국어;ソウル,서울;プサン,釜山,부산;とうきょう,東京,도쿄;おおさか,大阪,오사카;きょうと,京都,교토;なら,奈良,나라;こうべ,神戸,고베;ふくおか,福岡,후쿠오카;ほっかいどう,北海道,홋카이도;さっぽろ,札幌,삿포로;おきなわ,沖縄,오키나와;なごや,名古屋,나고야;よこはま,横浜,요코하마;しんじゅく,新宿,신주쿠;しぶや,渋谷,시부야;あさくさ,浅草,아사쿠사;ふじさん,富士山,후지산
+# verb 기본 동사
+いく,行く,가다;くる,来る,오다;かえる,帰る,돌아가다;もどる,戻る,되돌아가다;する,하다;ある,있다 (물건);いる,있다 (사람·동물);なる,되다;たべる,食べる,먹다;のむ,飲む,마시다;みる,見る,보다;きく,聞く,듣다·묻다;はなす,話す,이야기하다;いう,言う,말하다;よむ,読む,읽다;かく,書く,쓰다;かう,買う,사다;うる,売る,팔다;はらう,払う,지불하다;ねる,寝る,자다;おきる,起きる,일어나다;あう,会う,만나다;まつ,待つ,기다리다;あるく,歩く,걷다;はしる,走る,달리다;すわる,座る,앉다;たつ,立つ,서다;やすむ,休む,쉬다;あそぶ,遊ぶ,놀다;はたらく,働く,일하다
+わかる,分かる,알다·이해하다;しる,知る,알다 (정보);おも'う,思う,생각하다;かんがえる,考える,깊이 생각하다;おぼえる,覚える,외우다;わすれる,忘れる,잊다;おしえる,教える,가르치다·알려 주다;ならう,習う,배우다;つかう,使う,사용하다;つくる,作る,만들다;できる,할 수 있다;てつだう,手伝う,돕다;たすける,助ける,구하다;あげる,주다;もらう,받다;くれる,(나에게) 주다;かす,貸す,빌려주다;かりる,借りる,빌리다;かえす,返す,돌려주다;おくる,送る,보내다;もつ,持つ,들다·가지다;とる,取る,잡다·집다;とる,撮る,(사진을) 찍다;みせる,見せる,보여 주다;えらぶ,選ぶ,고르다;たのむ,頼む,부탁하다·주문하다
+# verb2 이동·생활 동사
+のる,乗る,타다;おりる,降りる,내리다;のりかえる,乗り換える,갈아타다;まがる,曲がる,(모퉁이를) 돌다;わたる,渡る,건너다;とまる,止まる,멈추다;とまる,泊まる,묵다;つく,着く,도착하다;でる,出る,나가다·나오다;はいる,入る,들어가다;いそぐ,急ぐ,서두르다;おくれる,遅れる,늦다;まよ'う,迷う,헤매다;さがす,探す,찾다;みつける,見つける,발견하다;なくす,無くす,잃어버리다;おとす,落とす,떨어뜨리다;ひろ'う,拾う,줍다;あける,開ける,열다;しめる,閉める,닫다;つける,켜다;けす,消す,끄다·지우다;はじまる,始まる,시작되다;おわる,終わる,끝나다;おす,押す,누르다·밀다;ひく,引く,당기다;いれる,入れる,넣다;だす,出す,꺼내다·내다
+きる,着る,(옷을) 입다;はく,履く,신다·(바지를) 입다;ぬぐ,脱ぐ,벗다;かぶる,(모자를) 쓰다;あらう,洗う,씻다;みがく,磨く,닦다;きる,切る,자르다;やく,焼く,굽다;あたためる,温める,데우다;ふる,降る,(비·눈이) 내리다;さく,咲く,(꽃이) 피다;すむ,住む,살다;うまれる,生まれる,태어나다;しぬ,死ぬ,죽다;わらう,笑う,웃다;なく,泣く,울다;おこる,怒る,화내다;つかれる,疲れる,지치다;およぐ,泳ぐ,헤엄치다;うたう,歌う,노래하다;おどる,踊る,춤추다;す'う,吸う,(담배를) 피우다·들이마시다;よ'う,酔う,취하다;こわれる,壊れる,고장 나다;なおす,直す,고치다;よぶ,呼ぶ,부르다;つたえる,伝える,전하다;かわる,変わる,바뀌다;やめる,止める,그만두다;つづける,続ける,계속하다;ためす,試す,시험해 보다;たりる,足りる,충분하다
+# suru 하다가 붙는 말
+かくにんする,確認する,확인하다;あんないする,案内する,안내하다;せつめいする,説明する,설명하다;れんらくする,連絡する,연락하다;しんぱいする,心配する,걱정하다;じゅんびする,準備する,준비하다;りようする,利用する,이용하다;へんこうする,変更する,변경하다;しょうかいする,紹介する,소개하다;けっこんする,結婚する,결혼하다;そうだんする,相談する,상담하다;うんてんする,運転する,운전하다;とうちゃくする,到着する,도착하다;しっぱいする,失敗する,실패하다;せいこうする,成功する,성공하다;ちゅうもんする,注文する,주문하다;よやくする,予約する,예약하다;りょうがえする,両替する,환전하다;キャンセルする,취소하다;コピーする,복사하다
+# i-adj い형용사
+おおきい,大きい,크다;ちいさい,小さい,작다;たかい,高い,높다·비싸다;ひくい,低い,낮다;やすい,安い,싸다;ながい,長い,길다;みじかい,短い,짧다;ひろい,広い,넓다;せまい,狭い,좁다;あたらしい,新しい,새롭다;ふるい,古い,오래되다;いい,良い,좋다;わるい,悪い,나쁘다;おおい,多い,많다;すくない,少ない,적다;はやい,早い,이르다;はやい,速い,빠르다;おそい,遅い,늦다·느리다;ちかい,近い,가깝다;とおい,遠い,멀다;おもい,重い,무겁다;かるい,軽い,가볍다;つよい,強い,강하다;よわい,弱い,약하다;あつい,暑い,덥다;さむい,寒い,춥다;あつい,熱い,뜨겁다;つめたい,冷たい,차갑다;あたたかい,暖かい,따뜻하다;すずしい,涼しい,시원하다;むしあつい,蒸し暑い,무덥다
+おもしろい,面白い,재미있다;つまらない,재미없다;たのしい,楽しい,즐겁다;うれしい,嬉しい,기쁘다;かなしい,悲しい,슬프다;さびしい,寂しい,외롭다;こわい,怖い,무섭다;いたい,痛い,아프다;ねむい,眠い,졸리다;いそがしい,忙しい,바쁘다;むずかしい,難しい,어렵다;やさしい,優しい,상냥하다;かわいい,可愛い,귀엽다;うつくしい,美しい,아름답다;かっこいい,멋있다;すごい,굉장하다;ほしい,欲しい,갖고 싶다;あかるい,明るい,밝다;くらい,暗い,어둡다;うるさい,시끄럽다;わかい,若い,젊다;あつい,厚い,두껍다;ふとい,太い,굵다;ほそい,細い,가늘다;やわらかい,柔らかい,부드럽다;かたい,硬い,딱딱하다;きたない,汚い,더럽다;くさい,臭い,냄새나다;めずらしい,珍しい,드물다;ない,無い,없다;あおい,青い,파랗다;あかい,赤い,빨갛다
+# na-adj な형용사
+きれい,綺麗,예쁘다·깨끗하다;しずか,静か,조용하다;にぎやか,賑やか,북적이다;べんり,便利,편리하다;ふべん,不便,불편하다;ゆうめい,有名,유명하다;しんせつ,親切,친절하다;げんき,元気,건강하다·기운차다;すき,好き,좋아하다;きらい,嫌い,싫어하다;だいすき,大好き,아주 좋아하다;じょうず,上手,잘하다;へた,下手,서투르다;かんたん,簡単,간단하다;ふくざつ,複雑,복잡하다;たいせつ,大切,소중하다;ひつよう,必要,필요하다;あんぜん,安全,안전하다;ひま,暇,한가하다;たいへん,大変,힘들다;いろいろ,色々,여러 가지다;とくべつ,特別,특별하다;ふつう,普通,보통이다;おなじ,同じ,같다;へん,変,이상하다;まじめ,真面目,성실하다;しあわせ,幸せ,행복하다;ざんねん,残念,아쉽다;しんせん,新鮮,신선하다;らく,楽,편하다;じゆう,自由,자유롭다;ていねい,丁寧,정중하다;おしゃれ,세련되다;すてき,素敵,멋지다;しつれい,失礼,무례하다
+# adverb 자주 쓰는 부사
+とても,아주;すごく,굉장히;もっと,더;いちばん,一番,가장;すこし,少し,조금;たくさん,많이;いっぱい,가득;だいたい,大体,대체로;ほとんど,거의;ぜんぜん,全然,전혀;あまり,별로 (부정과 함께);かなり,꽤;ちょうど,딱·마침;やく,約,약·대략;だけ,~만;いつも,항상;よく,자주·잘;ときどき,時々,가끔;たまに,드물게;もう,이미·이제;まだ,아직;すぐ,곧·바로;あとで,後で,나중에;さきに,先に,먼저;いっしょに,一緒に,함께;ひとりで,一人で,혼자서;ゆっくり,천천히;はやく,早く,빨리;きゅうに,急に,갑자기;とつぜん,突然,돌연;ぜひ,是非,꼭;きっと,틀림없이;やっぱり,역시;もし,만약;とくに,特に,특히;はじめて,初めて,처음으로;また,또;ずっと,계속·쭉;ちゃんと,제대로;べつに,別に,딱히
+# connect 이어 주는 말
+そして,그리고;それから,그다음에;でも,하지만;しかし,그러나;だから,그래서;それで,그래서·그런데;じゃあ,그럼;では,그럼 (정중);たとえば,例えば,예를 들면;ところで,그런데 (화제 전환);それに,게다가;または,또는;つまり,즉;じつは,実は,실은;とりあえず,우선·일단;えっと,저기·음…;あのう,저기요·저…
+</script>
+
+<!-- 문장: 단어들|번역|설명. 단어는 표기/읽기/뜻, 앞 기호 ^조사 !동사 *형용사 =문장 끝 +부사·기타 -->
+<script type="text/plain" id="d-sents">
+## real 실전용
+# r-greet 인사·첫 만남
+=はじめまして/처음_뵙겠습니다|처음 뵙겠습니다.
+韓国/かんこく/한국 ^から/에서 !来ました/きました/왔어요|한국에서 왔어요.
+私/わたし/저 ^は/는 キム/김 ^と/라고 !申します/もうします/합니다|저는 김이라고 합니다.
+=よろしく/잘 !お願いします/おねがいします/부탁드려요|잘 부탁드려요.
+お名前/おなまえ/성함 ^は/은 何/なん/무엇 =ですか/이에요?|성함이 어떻게 되세요?
+日本/にほん/일본 ^は/은 +初めて/はじめて/처음 =です/이에요|일본은 처음이에요.
+日本語/にほんご/일본어 ^が/를 +少し/すこし/조금 +だけ/만 !話せます/はなせます/할_수_있어요|일본어를 조금만 할 수 있어요.
++どうも/정말 =ありがとうございました/감사했습니다|정말 감사했습니다.
++また/또 !会いましょう/あいましょう/만나요|또 만나요.
+# r-talk 말이 안 통할 때
+=すみません/죄송해요 、 日本語/にほんご/일본어 ^が/를 !わかりません/몰라요|죄송해요, 일본어를 몰라요.
++もう一度/もういちど/한_번_더 !お願いします/おねがいします/부탁해요|한 번 더 말씀해 주세요.
++ゆっくり/천천히 !話して/はなして/말해 =ください/주세요|천천히 말해 주세요.
+英語/えいご/영어 ^は/는 !できますか/할_수_있어요?|영어 하실 수 있어요?
+韓国語/かんこくご/한국어 ^の/의 メニュー/메뉴 ^は/는 !ありますか/있어요?|한국어 메뉴 있어요?
+これ/이것 ^は/은 日本語/にほんご/일본어 ^で/로 何/なん/뭐 ^と/라고 !言いますか/いいますか/말해요?|이건 일본어로 뭐라고 해요?
+ここ/여기 ^に/에 !書いて/かいて/써 =ください/주세요|여기에 써 주세요.
+どう/어떤 いう/하는 意味/いみ/뜻 =ですか/이에요?|무슨 뜻이에요?
+翻訳アプリ/ほんやくアプリ/번역_앱 ^を/을 !使っても/つかっても/써도 *いいですか/괜찮아요?|번역 앱을 써도 돼요?
+# r-airport 공항·입국
+観光/かんこう/관광 =です/이에요|관광하러 왔어요. (입국 목적을 물을 때)
+三日間/みっかかん/3일간 !滞在します/たいざいします/머물러요|3일간 머물러요.
+新宿/しんじゅく/신주쿠 ^の/의 ホテル/호텔 ^に/에 !泊まります/とまります/묵어요|신주쿠에 있는 호텔에 묵어요.
+荷物/にもつ/짐 ^が/이 !出て/でて/나와 !きません/오지_않아요|짐이 안 나와요.
+両替所/りょうがえじょ/환전소 ^は/는 どこ/어디 =ですか/예요?|환전소는 어디예요?
+市内/しない/시내 ^まで/까지 どう/어떻게 !行けば/いけば/가면 *いいですか/좋아요?|시내까지 어떻게 가면 돼요?
+窓側/まどがわ/창가_쪽 ^の/의 席/せき/자리 ^を/를 !お願いします/おねがいします/부탁해요|창가 쪽 자리로 부탁해요.
+この/이 荷物/にもつ/짐 ^を/을 !預けたいです/あずけたいです/맡기고_싶어요|이 짐을 맡기고 싶어요.
+# r-way 길 묻기
+=すみません/실례합니다 、 駅/えき/역 ^は/은 どこ/어디 =ですか/예요?|실례합니다, 역은 어디예요?
+トイレ/화장실 ^は/은 どこ/어디 ^に/에 !ありますか/있어요?|화장실은 어디에 있어요?
+この/이 近く/ちかく/근처 ^に/에 コンビニ/편의점 ^は/은 !ありますか/있어요?|이 근처에 편의점 있어요?
+ここ/여기 ^から/에서 *遠いですか/とおいですか/멀어요?|여기서 멀어요?
+!歩いて/あるいて/걸어서 何分/なんぷん/몇_분 +ぐらい/정도 =ですか/예요?|걸어서 몇 분 정도예요?
+道/みち/길 ^に/을 !迷いました/まよいました/잃었어요|길을 잃었어요.
+地図/ちず/지도 ^で/로 !教えて/おしえて/알려 =ください/주세요|지도로 알려 주세요.
+ここ/여기 ^に/에 !行きたいです/いきたいです/가고_싶어요|여기에 가고 싶어요.
++まっすぐ/쭉 !行って/いって/가서 、 右/みぎ/오른쪽 ^に/으로 !曲がって/まがって/꺾어 =ください/주세요|쭉 가서 오른쪽으로 꺾어 주세요. (들을 말)
+# r-train 전철·버스·택시
+切符/きっぷ/표 ^は/는 どこ/어디 ^で/에서 !買えますか/かえますか/살_수_있어요?|표는 어디서 살 수 있어요?
+この/이 電車/でんしゃ/전철 ^は/은 渋谷/しぶや/시부야 ^に/에 !行きますか/いきますか/가요?|이 전철은 시부야에 가요?
+何番線/なんばんせん/몇_번_승강장 =ですか/이에요?|몇 번 승강장이에요?
+どこ/어디 ^で/에서 !乗り換えますか/のりかえますか/갈아타요?|어디서 갈아타요?
+次/つぎ/다음 ^の/의 駅/えき/역 ^で/에서 !降ります/おります/내려요|다음 역에서 내려요.
+終電/しゅうでん/막차 ^は/는 何時/なんじ/몇_시 =ですか/예요?|막차는 몇 시예요?
+カード/카드 ^に/에 !チャージしたいです/충전하고_싶어요|카드에 충전하고 싶어요.
+この/이 住所/じゅうしょ/주소 ^まで/까지 !お願いします/おねがいします/부탁해요|이 주소까지 가 주세요. (택시)
+ここ/여기 ^で/에서 !止めて/とめて/세워 =ください/주세요|여기서 세워 주세요.
+京都/きょうと/교토 ^まで/까지 大人/おとな/어른 二枚/にまい/두_장 !お願いします/おねがいします/부탁해요|교토까지 어른 두 장 주세요.
+# r-hotel 숙소
+チェックイン/체크인 ^を/을 !お願いします/おねがいします/부탁해요|체크인 부탁해요.
+予約した/よやくした/예약한 キム/김 =です/이에요|예약한 김이에요.
+チェックアウト/체크아웃 ^は/은 何時/なんじ/몇_시 =ですか/예요?|체크아웃은 몇 시예요?
+荷物/にもつ/짐 ^を/을 !預かって/あずかって/맡아 !もらえますか/주실_수_있어요?|짐을 맡아 주실 수 있어요?
+Wi-Fi/ワイファイ/와이파이 ^の/의 パスワード/비밀번호 ^を/를 !教えて/おしえて/알려 =ください/주세요|와이파이 비밀번호를 알려 주세요.
+お湯/おゆ/뜨거운_물 ^が/이 !出ません/でません/안_나와요|뜨거운 물이 안 나와요.
+エアコン/에어컨 ^が/이 !壊れて/こわれて/고장_나 !います/있어요|에어컨이 고장 났어요.
+部屋/へや/방 ^に/에 鍵/かぎ/열쇠 ^を/를 !忘れました/わすれました/두고_왔어요|방에 열쇠를 두고 왔어요.
+タオル/수건 ^を/을 +もう/더 一枚/いちまい/한_장 =ください/주세요|수건 한 장 더 주세요.
+朝食/ちょうしょく/조식 ^は/은 何時/なんじ/몇_시 ^から/부터 =ですか/예요?|조식은 몇 시부터예요?
+タクシー/택시 ^を/를 !呼んで/よんで/불러 =ください/주세요|택시를 불러 주세요.
+# r-enter 식당 들어가기
+何名様/なんめいさま/몇_분 =ですか/이세요?|몇 분이세요? (들을 말)
+二人/ふたり/두_명 =です/이에요|두 명이에요.
+予約/よやく/예약 ^は/은 !して/해 !いません/있지_않아요|예약은 안 했어요.
+どのくらい/얼마나 !待ちますか/まちますか/기다려요?|얼마나 기다려요?
+禁煙席/きんえんせき/금연석 ^は/은 !ありますか/있어요?|금연석 있어요?
+今日/きょう/오늘 ^の/의 七時/しちじ/7시 ^に/에 !予約したいです/よやくしたいです/예약하고_싶어요|오늘 7시에 예약하고 싶어요.
+ここ/여기 ^に/에 !座っても/すわっても/앉아도 *いいですか/괜찮아요?|여기 앉아도 돼요?
+# r-order 주문하기
+=すみません/저기요 、 注文/ちゅうもん/주문 !お願いします/おねがいします/부탁해요|저기요, 주문할게요.
+メニュー/메뉴 ^を/를 !見せて/みせて/보여 =ください/주세요|메뉴판 좀 보여 주세요.
+おすすめ/추천_메뉴 ^は/는 何/なん/뭐 =ですか/예요?|추천 메뉴는 뭐예요?
+これ/이것 ^を/을 一つ/ひとつ/하나 =ください/주세요|이거 하나 주세요.
++とりあえず/일단 生ビール/なまビール/생맥주 二つ/ふたつ/두_개 !お願いします/おねがいします/부탁해요|일단 생맥주 두 잔 주세요.
+これ/이것 ^は/은 *辛いですか/からいですか/매워요?|이거 매워요?
+わさび/와사비 +抜き/ぬき/빼고 ^で/로 !お願いします/おねがいします/부탁해요|와사비 빼고 주세요.
+卵/たまご/달걀 ^の/의 アレルギー/알레르기 ^が/가 !あります/있어요|달걀 알레르기가 있어요.
+豚肉/ぶたにく/돼지고기 ^は/는 !入って/はいって/들어 !いますか/있어요?|돼지고기가 들어 있어요?
+同じ/おなじ/같은 もの/것 ^を/을 =ください/주세요|같은 걸로 주세요.
+!注文した/ちゅうもんした/주문한 料理/りょうり/요리 ^が/가 +まだ/아직 !来て/きて/와 !いません/있지_않아요|주문한 음식이 아직 안 나왔어요.
+# r-eat 먹으면서·계산할 때
+お水/おみず/물 ^を/을 =ください/주세요|물 좀 주세요.
+お箸/おはし/젓가락 ^を/을 !落として/おとして/떨어뜨려 !しまいました/버렸어요|젓가락을 떨어뜨렸어요.
++とても/정말 *おいしいです/맛있어요|정말 맛있어요.
+おなか/배 ^が/가 +いっぱい/가득 =です/이에요|배불러요.
+おかわり/리필 !できますか/할_수_있어요?|리필돼요?
+お会計/おかいけい/계산 !お願いします/おねがいします/부탁해요|계산해 주세요.
+カード/카드 ^で/로 !払えますか/はらえますか/낼_수_있어요?|카드로 계산할 수 있어요?
+別々/べつべつ/따로따로 ^に/로 !お願いします/おねがいします/부탁해요|따로따로 계산해 주세요.
+現金/げんきん/현금 +だけ/만 =です/이에요|현금만 돼요. (들을 말)
+!ごちそうさまでした/잘_먹었습니다|잘 먹었습니다.
+# r-shop 쇼핑
+これ/이것 ^は/은 +いくら/얼마 =ですか/예요?|이거 얼마예요?
+!見て/みて/보고 !いる/있는 +だけ/뿐 =です/이에요|그냥 구경하는 거예요.
+!試着しても/しちゃくしても/입어_봐도 *いいですか/괜찮아요?|입어 봐도 돼요?
++もっと/더 *大きい/おおきい/큰 サイズ/사이즈 ^は/는 !ありますか/있어요?|더 큰 사이즈 있어요?
+ほか/다른 ^の/의 色/いろ/색 ^は/은 !ありますか/있어요?|다른 색 있어요?
++ちょっと/좀 *高いです/たかいです/비싸요|좀 비싸네요.
+これ/이것 ^に/로 !します/할게요|이걸로 할게요.
+免税/めんぜい/면세 !できますか/돼요?|면세돼요?
+プレゼント用/プレゼントよう/선물용 ^に/으로 !包んで/つつんで/포장해 =ください/주세요|선물용으로 포장해 주세요.
+!返品したい/へんぴんしたい/반품하고_싶은 +ん/것 =ですが/인데요|반품하고 싶은데요.
+この/이 商品/しょうひん/상품 ^を/을 !探して/さがして/찾고 !います/있어요|이 상품을 찾고 있어요.
+# r-conveni 편의점
+袋/ふくろ/봉투 ^は/는 !ご利用ですか/ごりようですか/이용하세요?|봉투 필요하세요? (들을 말)
+袋/ふくろ/봉투 ^は/는 !いらないです/필요_없어요|봉투는 필요 없어요.
+お弁当/おべんとう/도시락 ^を/을 !温めますか/あたためますか/데울까요?|도시락 데워 드릴까요? (들을 말)
+!温めて/あたためて/데워 =ください/주세요|데워 주세요.
+お箸/おはし/젓가락 ^を/을 二膳/にぜん/두_벌 =ください/주세요|젓가락 두 벌 주세요.
+ストロー/빨대 ^は/는 !ありますか/있어요?|빨대 있어요?
+交通カード/こうつうカード/교통카드 ^で/로 !払います/はらいます/낼게요|교통카드로 낼게요.
+レシート/영수증 ^を/을 =ください/주세요|영수증 주세요.
+ATM/エーティーエム/현금_인출기 ^は/는 !ありますか/있어요?|현금 인출기 있어요?
+# r-tour 관광지·사진
+入場料/にゅうじょうりょう/입장료 ^は/는 +いくら/얼마 =ですか/예요?|입장료는 얼마예요?
+何時/なんじ/몇_시 ^まで/까지 !開いて/あいて/열려 !いますか/있어요?|몇 시까지 열어요?
+写真/しゃしん/사진 ^を/을 !撮っても/とっても/찍어도 *いいですか/괜찮아요?|사진 찍어도 돼요?
+写真/しゃしん/사진 ^を/을 !撮って/とって/찍어 !もらえますか/주실_수_있어요?|사진 좀 찍어 주실 수 있어요?
++一緒に/いっしょに/같이 !撮りましょう/とりましょう/찍어요|같이 찍어요.
+韓国語/かんこくご/한국어 ^の/의 パンフレット/팸플릿 ^は/은 !ありますか/있어요?|한국어 팸플릿 있어요?
+チケット/티켓 ^を/을 二枚/にまい/두_장 =ください/주세요|티켓 두 장 주세요.
+景色/けしき/경치 ^が/가 +本当に/ほんとうに/정말 *きれい/예쁘다 =ですね/네요|경치가 정말 예쁘네요.
+お土産/おみやげ/기념품 ^は/은 どこ/어디 ^で/에서 !売って/うって/팔고 !いますか/있어요?|기념품은 어디서 팔아요?
+# r-sick 아플 때
+具合/ぐあい/몸_상태 ^が/가 *悪いです/わるいです/나빠요|몸이 안 좋아요.
+頭/あたま/머리 ^が/가 *痛いです/いたいです/아파요|머리가 아파요.
+昨日/きのう/어제 ^から/부터 熱/ねつ/열 ^が/이 !あります/있어요|어제부터 열이 있어요.
+お腹/おなか/배 ^を/를 !壊しました/こわしました/탈_냈어요|배탈이 났어요.
+風邪薬/かぜぐすり/감기약 ^を/을 =ください/주세요|감기약 주세요.
+病院/びょういん/병원 ^に/에 !連れて行って/つれて'いって/데려가 =ください/주세요|병원에 데려가 주세요.
+この/이 薬/くすり/약 ^は/은 +いつ/언제 !飲みますか/のみますか/먹어요?|이 약은 언제 먹어요?
+一日/いちにち/하루 三回/さんかい/세_번 、 食後/しょくご/식후 ^に/에 !飲んで/のんで/먹어 =ください/주세요|하루 세 번, 식후에 드세요. (들을 말)
+# r-help 긴급·분실
+!助けて/たすけて/도와 =ください/주세요|도와주세요!
+警察/けいさつ/경찰 ^を/을 !呼んで/よんで/불러 =ください/주세요|경찰을 불러 주세요.
+救急車/きゅうきゅうしゃ/구급차 ^を/를 !お願いします/おねがいします/부탁해요|구급차를 불러 주세요.
+財布/さいふ/지갑 ^を/을 !なくしました/잃어버렸어요|지갑을 잃어버렸어요.
+パスポート/여권 ^が/이 !見つかりません/みつかりません/안_보여요|여권이 안 보여요.
+電車/でんしゃ/전철 ^に/에 かばん/가방 ^を/을 !忘れました/わすれました/두고_내렸어요|전철에 가방을 두고 내렸어요.
+交番/こうばん/파출소 ^は/는 どこ/어디 =ですか/예요?|파출소는 어디예요?
+電話/でんわ/전화 ^を/를 !貸して/かして/빌려 !もらえますか/주실_수_있어요?|전화 좀 빌려주실 수 있어요?
+# r-chat 가벼운 대화
+今日/きょう/오늘 ^は/은 *暑い/あつい/덥다 =ですね/네요|오늘 덥네요.
+お仕事/おしごと/일 ^は/은 何/なに/무엇 ^を/을 !して/하고 !いますか/있어요?|무슨 일을 하세요?
+趣味/しゅみ/취미 ^は/는 何/なん/뭐 =ですか/예요?|취미는 뭐예요?
+日本/にほん/일본 ^の/의 アニメ/애니메이션 ^が/을 *大好き/だいすき/아주_좋아함 =です/이에요|일본 애니메이션을 아주 좋아해요.
+どこ/어디 ^が/가 +一番/いちばん/제일 *よかったですか/좋았어요?|어디가 제일 좋았어요?
++ぜひ/꼭 韓国/かんこく/한국 ^に/에 !来て/きて/와 =ください/주세요|한국에 꼭 놀러 오세요.
+LINE/ライン/라인 ^を/을 !交換しませんか/こうかんしませんか/교환하지_않을래요?|라인 교환할래요?
++とても/아주 *楽しかったです/たのしかったです/즐거웠어요|아주 즐거웠어요.
+日本語/にほんご/일본어 ^が/를 *お上手/おじょうず/잘하심 =ですね/네요|일본어 잘하시네요. (들을 말)
++いいえ/아니요 、 +まだまだ/아직_멀었음 =です/이에요|아니에요, 아직 멀었어요.
+# r-casual 친구끼리 반말
+何/なに/뭐 !してるの/하고_있어?|뭐 해?
++一緒に/いっしょに/같이 !行こう/いこう/가자|같이 가자.
++ちょっと/잠깐 !待って/まって/기다려|잠깐만 기다려.
+これ/이거 、 +めっちゃ/엄청 *うまい/맛있다|이거 엄청 맛있다.
++マジで/진짜로|진짜?
+*いい/좋다 =ね/네|좋네.
+お腹/おなか/배 !すいた/고파졌다|배고프다.
++もう/이제 !帰る/かえる/돌아가다 =ね/~게|나 이제 갈게.
+## gram 문법 이해용
+# g-order 어순은 한국어와 같다
+私/わたし/나 ^は/는 パン/빵 ^を/을 !食べます/たべます/먹어요|나는 빵을 먹어요.|동사가 맨 뒤에 와요. 한국어 순서 그대로예요.
+私/わたし/나 ^は/는 +毎朝/まいあさ/매일_아침 コーヒー/커피 ^を/를 !飲みます/のみます/마셔요|나는 매일 아침 커피를 마셔요.
+パン/빵 ^を/을 !食べます/たべます/먹어요|(나는) 빵을 먹어요.|누구인지 뻔하면 주어를 빼요. 한국어와 같아요.
+明日/あした/내일 友達/ともだち/친구 ^と/와 京都/きょうと/교토 ^へ/로 !行きます/いきます/가요|내일 친구와 교토로 가요.|조사 へ는 '헤'가 아니라 '에'로 읽어요.
+*新しい/あたらしい/새로운 靴/くつ/신발 ^を/을 !買いました/かいました/샀어요|새 신발을 샀어요.|꾸미는 말은 명사 앞에 와요.
+# g-desu 명사 + です
+私/わたし/저 ^は/는 学生/がくせい/학생 =です/이에요|저는 학생이에요.|です는 '~이에요/예요'예요. 받침에 따라 바뀌지 않아요.
+私/わたし/저 ^は/는 学生/がくせい/학생 =じゃないです/이_아니에요|저는 학생이 아니에요.
+昨日/きのう/어제 ^は/는 休み/やすみ/쉬는_날 =でした/이었어요|어제는 쉬는 날이었어요.|과거는 でした예요.
+これ/이것 ^は/은 お茶/おちゃ/차 =ですか/예요?|이건 차예요?|끝에 か만 붙이면 질문이 돼요.
+彼/かれ/그 ^は/는 学生/がくせい/학생 =だ/이다|그는 학생이다.|です를 편하게 말하면 だ예요.
+# g-wa-ga は와 が
+私/わたし/저 ^は/는 韓国人/かんこくじん/한국인 =です/이에요|저는 한국인이에요.|は는 '~은/는'. 이야기의 주제를 꺼내요. '와'로 읽어요.
+だれ/누구 ^が/가 !来ましたか/きましたか/왔어요?|누가 왔어요?|묻는 말 뒤에는 は가 아니라 が를 써요.
+田中さん/たなかさん/다나카_씨 ^が/가 !来ました/きました/왔어요|다나카 씨가 왔어요.|새로 알려 주는 정보에 が를 붙여요.
+肉/にく/고기 ^は/는 !食べます/たべます/먹어요 ^が/지만 、 魚/さかな/생선 ^は/은 !食べません/たべません/안_먹어요|고기는 먹지만 생선은 안 먹어요.|둘을 비교할 때도 は예요. 문장을 잇는 が는 '~지만'이에요.
+猫/ねこ/고양이 ^が/를 *好き/すき/좋아함 =です/이에요|고양이를 좋아해요.|한국어는 '를'이지만 일본어는 が를 써요.
+象/ぞう/코끼리 ^は/는 鼻/はな/코 ^が/가 *長いです/ながいです/길어요|코끼리는 코가 길어요.
+# g-ni-de に와 で
+部屋/へや/방 ^に/에 !います/있어요|방에 있어요.|に는 존재하는 곳에 찍는 점이에요.
+部屋/へや/방 ^で/에서 !寝ます/ねます/자요|방에서 자요.|で는 행동이 벌어지는 무대예요.
+七時/しちじ/7시 ^に/에 !起きます/おきます/일어나요|7시에 일어나요.|시각에도 に를 써요.
+バス/버스 ^で/로 !行きます/いきます/가요|버스로 가요.|수단과 도구도 で예요.
+バス/버스 ^に/를 !乗ります/のります/타요|버스를 타요.|'를'이 아니라 に예요. 많이 틀리는 곳이에요.
+友達/ともだち/친구 ^に/를 !会います/あいます/만나요|친구를 만나요.|만나다도 に를 써요.
+箸/はし/젓가락 ^で/으로 !食べます/たべます/먹어요|젓가락으로 먹어요.
+# g-no の·と·も·から·まで
+私/わたし/나 ^の/의 かばん/가방 =です/이에요|제 가방이에요.
+日本語/にほんご/일본어 ^の/의 本/ほん/책 =です/이에요|일본어 책이에요.|한국어에서 '의'를 빼는 곳에도 の는 꼭 넣어요.
+この/이 傘/かさ/우산 ^は/은 私/わたし/나 ^の/것 =です/이에요|이 우산은 제 거예요.|の 하나로 '~의 것'도 돼요.
+私/わたし/저 ^も/도 !行きます/いきます/가요|저도 가요.
+りんご/사과 ^と/와 バナナ/바나나 ^を/를 !買いました/かいました/샀어요|사과와 바나나를 샀어요.
+九時/くじ/9시 ^から/부터 五時/ごじ/5시 ^まで/까지 !働きます/はたらきます/일해요|9시부터 5시까지 일해요.
+電車/でんしゃ/전철 ^より/보다 バス/버스 ^の/의 ほう/쪽 ^が/이 *安いです/やすいです/싸요|전철보다 버스 쪽이 싸요.
+# g-aru ある와 いる
+駅前/えきまえ/역_앞 ^に/에 コンビニ/편의점 ^が/이 !あります/있어요|역 앞에 편의점이 있어요.|물건과 건물은 あります예요.
+公園/こうえん/공원 ^に/에 犬/いぬ/개 ^が/가 !います/있어요|공원에 개가 있어요.|스스로 움직이는 사람과 동물은 います예요.
+時間/じかん/시간 ^が/이 !ありません/없어요|시간이 없어요.|시간, 약속처럼 안 보이는 것도 あります예요.
+兄/あに/형 ^が/이 一人/ひとり/한_명 !います/있어요|형이 한 명 있어요.
+部屋/へや/방 ^に/에 だれ/아무 ^も/도 !いません/없어요|방에 아무도 없어요.
+# g-kosoado これ·それ·あれ
+これ/이것 ^は/은 何/なん/무엇 =ですか/이에요?|이건 뭐예요?|나와 가까우면 こ로 시작해요.
+それ/그것 ^を/을 !見せて/みせて/보여 =ください/주세요|그걸 보여 주세요.|상대와 가까우면 そ예요.
+あの/저 人/ひと/사람 ^は/은 だれ/누구 =ですか/예요?|저 사람은 누구예요?|둘 다에게서 멀면 あ예요.
+どの/어느 電車/でんしゃ/전철 ^に/을 !乗りますか/のりますか/타요?|어느 전철을 타요?|모르면 ど예요.
+この/이 店/みせ/가게 ^は/는 *おいしいです/맛있어요|이 가게는 맛있어요.|명사 앞에서는 これ가 아니라 この예요.
+# g-masu ます의 여러 모양
++毎日/まいにち/매일 水/みず/물 ^を/을 !飲みます/のみます/마셔요|매일 물을 마셔요.|현재와 미래는 ます예요.
+お酒/おさけ/술 ^は/은 !飲みません/のみません/안_마셔요|술은 안 마셔요.|부정은 ません이에요.
+昨日/きのう/어제 ビール/맥주 ^を/를 !飲みました/のみました/마셨어요|어제 맥주를 마셨어요.|과거는 ました예요.
+昨日/きのう/어제 ^は/는 何/なに/아무것 ^も/도 !飲みませんでした/のみませんでした/안_마셨어요|어제는 아무것도 안 마셨어요.|과거 부정은 ませんでした예요.
++一緒に/いっしょに/같이 !飲みましょう/のみましょう/마셔요|같이 마셔요.|권할 때는 ましょう예요.
++一緒に/いっしょに/같이 !飲みませんか/のみませんか/마시지_않을래요?|같이 마실래요?|조심스럽게 권할 때 써요.
+# g-te て형으로 잇기
+手/て/손 ^を/을 !洗って/あらって/씻고 、 ご飯/ごはん/밥 ^を/을 !食べます/たべます/먹어요|손을 씻고 밥을 먹어요.|て형은 '~하고, ~해서'예요. 문장을 이어 줘요.
++ちょっと/잠깐 !待って/まって/기다려 =ください/주세요|잠깐 기다려 주세요.|て + ください는 부탁이에요.
+今/いま/지금 テレビ/텔레비전 ^を/을 !見て/みて/보고 !います/있어요|지금 텔레비전을 보고 있어요.|て + います는 진행 중이에요.
+東京/とうきょう/도쿄 ^に/에 !住んで/すんで/살고 !います/있어요|도쿄에 살고 있어요.|계속되는 상태에도 써요.
+!食べて/たべて/먹어 !みます/볼게요|먹어 볼게요.|て + みる는 '~해 보다'예요. 한국어와 똑같아요.
+!入っても/はいっても/들어가도 *いいですか/괜찮아요?|들어가도 돼요?|て + も + いい는 '~해도 되다'예요.
+ここ/여기 ^で/에서 !食べては/たべて.は/먹어서는 !いけません/안_돼요|여기서 먹으면 안 돼요.|금지예요. 이 は도 '와'로 읽어요.
+# g-nai 반말 부정과 과거
+肉/にく/고기 ^を/를 !食べない/たべない/안_먹다|고기를 안 먹어.|동사 뒤가 ない로 바뀌면 부정이에요.
+昨日/きのう/어제 京都/きょうと/교토 ^へ/로 !行った/いった/갔다|어제 교토에 갔어.|た로 끝나면 과거예요.
+写真/しゃしん/사진 ^を/을 !撮らないで/とらないで/찍지_말아 =ください/주세요|사진을 찍지 마세요.|ない + で + ください는 '~하지 마세요'예요.
+日本/にほん/일본 ^に/에 !行った/いった/간 こと/적 ^が/이 !あります/있어요|일본에 간 적이 있어요.|た + ことがある는 경험이에요.
+薬/くすり/약 ^を/을 !飲まなければ/のまなければ/먹지_않으면 !なりません/안_돼요|약을 먹어야 해요.|직역하면 '먹지 않으면 안 된다'예요.
+# g-i い형용사
+この/이 ラーメン/라면 ^は/은 *おいしいです/맛있어요|이 라면은 맛있어요.
+*おいしい/맛있는 ラーメン/라면 =です/이에요|맛있는 라면이에요.|い 그대로 명사를 꾸며요.
++あまり/별로 *おいしくないです/맛있지_않아요|별로 맛없어요.|부정은 い를 떼고 くない예요.
++とても/아주 *おいしかったです/맛있었어요|아주 맛있었어요.|과거는 い를 떼고 かった예요. おいしいでした는 틀려요.
+*安くて/やすくて/싸고 *おいしいです/맛있어요|싸고 맛있어요.|이을 때는 い를 떼고 くて예요.
++早く/はやく/빨리 !行きましょう/いきましょう/가요|빨리 가요.|い를 く로 바꾸면 '~하게'가 돼요.
+# g-na な형용사
+この/이 町/まち/동네 ^は/는 *静か/しずか/조용함 =です/이에요|이 동네는 조용해요.
+*静かな/しずかな/조용한 町/まち/동네 =です/이에요|조용한 동네예요.|명사를 꾸밀 때 な가 나타나서 な형용사예요.
++あまり/별로 *静か/しずか/조용함 =じゃないです/이_아니에요|별로 조용하지 않아요.|부정은 명사와 같아요.
+*静か/しずか/조용함 =でした/이었어요|조용했어요.
+*静か/しずか/조용함 ^で/하고 *きれいな/깨끗한 部屋/へや/방 =です/이에요|조용하고 깨끗한 방이에요.|きれい는 い로 끝나지만 な형용사예요.
+*上手/じょうず/능숙함 ^に/하게 !話します/はなします/말해요|능숙하게 말해요.|に를 붙이면 '~하게'예요.
+# g-want 원하는 것·할 수 있는 것
+寿司/すし/초밥 ^が/을 !食べたいです/たべたいです/먹고_싶어요|초밥을 먹고 싶어요.|ます를 떼고 たい를 붙여요.
++もう/더는 !食べたくないです/たべたくないです/먹고_싶지_않아요|더는 먹고 싶지 않아요.|たい는 い형용사처럼 바뀌어요.
+*新しい/あたらしい/새 カメラ/카메라 ^が/가 *欲しいです/ほしいです/갖고_싶어요|새 카메라가 갖고 싶어요.|물건을 원할 때는 ほしい예요.
+漢字/かんじ/한자 ^が/를 !読めます/よめます/읽을_수_있어요|한자를 읽을 수 있어요.|読む의 끝 u를 e로 바꾸고 る를 붙이면 '할 수 있다'예요.
+!泳ぐ/およぐ/헤엄치는 こと/것 ^が/이 !できます/가능해요|헤엄칠 수 있어요.|사전형 + ことができる도 같은 뜻이에요.
+映画/えいが/영화 ^を/를 !見/み/보 ^に/러 !行きます/いきます/가요|영화를 보러 가요.|ます를 뗀 모양 + に는 '~하러'예요.
+# g-join 이유·조건·추측
+*寒い/さむい/춥다 ^から/니까 、 窓/まど/창문 ^を/을 !閉めて/しめて/닫아 =ください/주세요|추우니까 창문을 닫아 주세요.|から는 '~니까'예요.
+熱/ねつ/열 ^が/이 !ある/있다 ^ので/어서 、 !休みます/やすみます/쉬어요|열이 있어서 쉬어요.|ので는 から보다 부드럽게 들려요.
+雨/あめ/비 ^が/가 !降ったら/ふったら/오면 、 !行きません/いきません/안_가요|비가 오면 안 가요.|たら는 '~하면'이에요. 과거형에 ら만 붙여요.
+右/みぎ/오른쪽 ^に/으로 !曲がると/まがると/꺾으면 、 駅/えき/역 ^が/이 !あります/있어요|오른쪽으로 꺾으면 역이 있어요.|と는 그러면 반드시 그렇게 되는 일에 써요.
+明日/あした/내일 ^は/은 雨/あめ/비 =でしょう/겠지요|내일은 비가 오겠지요.
+*いい/좋다 ^と/라고 !思います/おも'います/생각해요|좋다고 생각해요.|と思います로 의견을 부드럽게 말해요.
+!食べながら/たべながら/먹으면서 !話します/はなします/이야기해요|먹으면서 이야기해요.|ながら는 '~하면서'예요.
+# g-end 문장 끝의 느낌
+*いい/좋은 天気/てんき/날씨 =ですね/네요|날씨가 좋네요.|ね는 '그렇죠?' 하고 공감을 구해요.
+*おいしいですよ/맛있어요|맛있어요!|よ는 상대가 모르는 것을 알려 줘요.
+どこ/어디 ^へ/로 !行くの/いくの/가는_거야?|어디 가?|편한 질문은 か 대신 の를 많이 써요.
+!知って/しって/알고 !いるよね/있지?|알고 있지?|よね는 확인할 때 써요.
+</script>
 
 <script>
 const V = ['a', 'i', 'u', 'e', 'o'];
@@ -690,7 +1527,8 @@ const FOREIGN = [
 ];
 put('foreign', heads(V, v => `${VKO[v]} ${v}<small>작은 ${{ a:'ァ', i:'ィ', u:'ゥ', e:'ェ', o:'ォ' }[v]}</small>`)
   + FOREIGN.map(([n, s, cells]) => label(n, s, '', false) + cells.split(' ').map(c => cell(c === '-' ? '' : c)).join('')).join(''));
-put('foreign2', [',シェ,she,셰', ',ジェ,je,제', ',チェ,che,체', ',イェ,ye,예', ',スィ,si,시', ',ズィ,zi,지', ',グァ,gwa,과', ',テュ,tyu,튜', ',デュ,dyu,듀', ',フュ,fyu,퓨', ',ヴュ,vyu,뷰'].map(c => cell(c)).join(''));
+const FOREIGN2 = [',シェ,she,셰', ',ジェ,je,제', ',チェ,che,체', ',イェ,ye,예', ',スィ,si,시', ',ズィ,zi,지', ',グァ,gwa,과', ',テュ,tyu,튜', ',デュ,dyu,듀', ',フュ,fyu,퓨', ',ヴュ,vyu,뷰'];
+put('foreign2', FOREIGN2.map(c => cell(c)).join(''));
 
 /* ---------- 헷갈리는 글자 ---------- */
 const PAIRS = [
@@ -730,6 +1568,103 @@ document.querySelectorAll('.words').forEach(el => {
 });
 document.querySelectorAll('.jp').forEach(el => { el.innerHTML = small(el.textContent); });
 
+/* ---------- 가나 → 로마자·한글 발음 ----------
+   위 표의 글자를 그대로 사전으로 쓴다. 읽기 안의 .은 조사 발음(は→와), '는 장음으로 합치지 말라는 표시 */
+const KANA = { '.は': ['wa', '와'], '.へ': ['e', '에'] };
+[...SEION.map(r => r[2]), ...DAKUON.map(r => r[4]), ...FOREIGN.map(r => r[2]), ...FOREIGN2].join(' ').replaceAll('*', '').split(' ').forEach(c => {
+  const [h, k, ro, ko] = c.split(',');
+  if (h && h !== '-') KANA[h] = [ro, ko];
+  if (k) KANA[k] = [ro, ko];
+});
+YOON.forEach(([h, , k, c, ko]) => ['a', 'u', 'o'].forEach((v, i) => {
+  KANA[h + 'ゃゅょ'[i]] = KANA[k + 'ャュョ'[i]] = [c + v, ko[i]];
+}));
+const LONG = { a: 'ā', i: 'ī', u: 'ū', e: 'ē', o: 'ō' };
+const JONG = { 'ㄱ': 1, 'ㄴ': 4, 'ㅁ': 16, 'ㅂ': 17, 'ㅅ': 19, 'ㅇ': 21 };
+function pron(kana) {
+  let ro = '', ko = '', v = '';
+  const at = i => KANA[kana.slice(i, i + 2)] ? 2 : KANA[kana[i]] ? 1 : 0;
+  const batchim = j => {
+    const c = ko.charCodeAt(ko.length - 1);
+    if (c >= 0xac00 && (c - 0xac00) % 28 === 0) ko = ko.slice(0, -1) + String.fromCharCode(c + JONG[j]);
+    else ko += j;
+  };
+  const stretch = () => { ro = ro.slice(0, -1) + LONG[v]; ko += VKO[v]; v = ''; };
+  for (let i = 0; i < kana.length;) {
+    const c = kana[i];
+    if (c === "'") { v = ''; i++; continue; }
+    if (c === 'ー') { if (v) stretch(); i++; continue; }
+    if ('っッんン'.includes(c)) {
+      const n = at(i + 1), next = n ? KANA[kana.slice(i + 1, i + 1 + n)][0] : '';
+      if ('っッ'.includes(c)) {
+        ro += next.startsWith('ch') ? 't' : next[0] || '';
+        batchim({ k: 'ㄱ', p: 'ㅂ' }[next[0]] || 'ㅅ');
+      } else {
+        ro += /^[aiueoy]/.test(next) ? "n'" : 'n';
+        batchim(!next || /^[kg]/.test(next) ? 'ㅇ' : /^[mbp]/.test(next) ? 'ㅁ' : 'ㄴ');
+      }
+      v = ''; i++; continue;
+    }
+    if ((c === 'う' && (v === 'o' || v === 'u')) || ('あえお'.includes(c) && { 'あ': 'a', 'え': 'e', 'お': 'o' }[c] === v)) { stretch(); i++; continue; }
+    if (c === 'い' && v === 'e') { ro += 'i'; ko += '에'; v = ''; i++; continue; }
+    const n = at(i);
+    if (!n) { ro += c; ko += c; v = ''; i++; continue; }
+    const [r, h] = KANA[kana.slice(i, i + n)];
+    ro += r; ko += h; v = r.slice(-1); i += n;
+  }
+  return [ro, ko];
+}
+const bare = s => s.replace(/[.']/g, '');
+const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f']/g, '').normalize('NFC').toLowerCase();
+/* 분류마다 { id, name, group, rows } */
+const parse = id => {
+  const out = []; let group = '';
+  $('#' + id).textContent.trim().split('\n').forEach(l => {
+    if (l.startsWith('## ')) group = l.split(' ')[1];
+    else if (l.startsWith('# ')) { const [, k, ...n] = l.split(' '); out.push({ id: k, name: n.join(' '), group, rows: [] }); }
+    else if (l) out[out.length - 1].rows.push(l);
+  });
+  return out;
+};
+
+/* ---------- 단어 ---------- */
+const WORDS = parse('d-words').map(c => ({ ...c, id: 'w-' + c.id, rows: c.rows.flatMap(l => l.split(';')) }));
+$('#n-words').textContent = WORDS.reduce((n, c) => n + c.rows.length, 0).toLocaleString('ko');
+$('#t-words').innerHTML = WORDS.map(c => `<section id="${c.id}"><h2>${c.name}<small>${c.rows.length}개</small></h2><div class="wgrid">${c.rows.map(w => {
+  const f = w.split(','), [ro, ko] = pron(f[0]), k = bare(f[0]), kj = f.length > 2 ? f[1] : '', mean = f[f.length - 1];
+  return `<button type="button" class="w" data-say="${k}" data-q="${k} ${kj} ${plain(ro)} ${ko} ${mean}"><span class="wj ${kj ? 'has-kj' : ''}" lang="ja"><b>${small(k)}</b>${kj ? `<i>${kj}</i>` : ''}</span><span class="pr"><b>${ro}</b> ${ko}</span><span class="mn">${mean}</span></button>`;
+}).join('')}</div></section>`).join('');
+
+/* ---------- 문장: 표기/읽기/뜻, 앞 기호는 품사 ---------- */
+const ROLE = { '^': 'p', '!': 'v', '*': 'a', '=': 'e', '+': 'x' };
+$('.legend').innerHTML = [['n', '명사'], ['p', '조사'], ['v', '동사'], ['a', '형용사'], ['x', '부사·기타'], ['e', '문장 끝·인사']].map(([r, n]) => `<span class="r-${r}">${n}</span>`).join('');
+/* 음성이 다르게 읽기 쉬운 한자는 가나로 넘긴다 */
+const SAY_KANA = /^(明日|私|辛い|何|昨日|今日|一日|開いて|家|抜き)/;
+function sentence(line) {
+  const [src, ko, tip] = line.split('|');
+  let said = '', ros = [], q = '';
+  const toks = src.trim().split(' ').map(x => {
+    if (x === '、') { said += x; return '<span class="sep" lang="ja">、</span>'; }
+    const r = ROLE[x[0]] || 'n', f = (r === 'n' ? x : x.slice(1)).split('/'), mean = f[f.length - 1].replaceAll('_', ' ');
+    let read = f.length > 2 ? f[1] : f[0];
+    if (r === 'p') read = read.replace(/^[はへ]$/, '.$&');
+    const [ro, kr] = pron(read), jp = bare(f[0]), kana = bare(read);
+    said += SAY_KANA.test(jp) ? kana : jp;
+    ros.push(ro); q += jp + ' ' + kana + ' ';
+    return `<span class="tok r-${r}"><span class="tr" lang="ja">${f.length > 2 ? kana : ''}</span><span class="tj" lang="ja">${small(jp)}</span><span class="pr">${kr}</span><span class="mn">${mean}</span></span>`;
+  }).join('');
+  return `<button type="button" class="s" data-say="${said}" data-q="${said} ${q}${plain(ros.join(' '))} ${ko}"><span class="toks">${toks}</span><span class="ko">${ko}</span><span class="ro pr">${ros.join(' ')}</span>${tip ? `<span class="tip">${tip}</span>` : ''}</button>`;
+}
+const SENTS = parse('d-sents');
+$('#t-sents').innerHTML = SENTS.map(c => `<section id="${c.id}" data-group="${c.group}"><h2>${c.name}<small>${c.rows.length}문장</small></h2><div class="sgrid2">${c.rows.map(sentence).join('')}</div></section>`).join('');
+
+/* ---------- 문법: {표기/읽기}에 읽는 법과 발음을 붙인다 ---------- */
+document.querySelectorAll('.sents').forEach(el => { el.innerHTML = el.textContent.trim().split('\n').map(sentence).join(''); });
+$('#v-grammar').innerHTML = $('#v-grammar').innerHTML.replace(/\{([^{}]+)\}/g, (_, x) => {
+  const [jp, read] = x.split('/');
+  return `<span class="jw"><ruby lang="ja">${small(bare(jp))}${read ? `<rt>${bare(read)}</rt>` : ''}</ruby><span class="pr">${pron(read || jp)[1]}</span></span>`;
+});
+
 /* ---------- 소리 ---------- */
 const synth = window.speechSynthesis;
 const jaVoice = () => synth && synth.getVoices().find(v => /^ja/i.test(v.lang));
@@ -749,15 +1684,58 @@ function say(text) {
   synth.speak(u);
 }
 
-/* ---------- 간단 / 상세 전환 ---------- */
+/* ---------- 화면 전환 ---------- */
+const VIEWS = ['simple', 'detail', 'words', 'sents', 'grammar'];
+const q = $('#q'), jump = $('#jump');
+let group = 'real';
+const opts = list => list.map(c => `<option value="${c.id}">${c.name}</option>`).join('');
+const JUMP = {
+  words: opts(WORDS),
+  sents: () => opts(SENTS.filter(c => c.group === group)),
+  grammar: opts([...document.querySelectorAll('#v-grammar section')].map(s => ({ id: s.id, name: s.dataset.name }))),
+};
+function fillJump(view, id) {
+  const o = JUMP[view];
+  if (!o) return;
+  jump.innerHTML = '<option value="">분류 고르기</option>' + (typeof o === 'function' ? o() : o);
+  jump.value = id || '';
+}
+/* 검색어가 있으면 맞는 카드만, 없으면 전부(문장은 고른 종류만) */
+function filter() {
+  const view = document.body.dataset.view, key = plain(q.value.trim());
+  let hit = 0;
+  if (view === 'words' || view === 'sents') document.querySelectorAll(`#v-${view} section`).forEach(s => {
+    let n = 0;
+    s.querySelectorAll('[data-q]').forEach(c => { c.hidden = !!key && !plain(c.dataset.q).includes(key); if (!c.hidden) n++; });
+    s.hidden = !n || (!key && s.dataset.group && s.dataset.group !== group);
+    hit += n;
+  });
+  else hit = 1;
+  $('#none').hidden = hit > 0;
+  document.querySelectorAll('[data-group][type]').forEach(b => b.setAttribute('aria-pressed', !key && b.dataset.group === group));
+}
 function route() {
-  const id = location.hash.slice(1), sec = id && document.getElementById(id);
-  const view = id === 'detail' || (sec && sec.closest('#v-detail')) ? 'detail' : 'simple';
+  const id = decodeURIComponent(location.hash.slice(1)), sec = VIEWS.includes(id) ? null : id && document.getElementById(id);
+  const box = sec && sec.closest('main > [id^="v-"]');
+  const view = box ? box.id.slice(2) : VIEWS.includes(id) ? id : 'simple';
   document.body.dataset.view = view;
   document.querySelectorAll('.seg a').forEach(a => a.hash === '#' + view ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
-  if (sec) sec.scrollIntoView(); else scrollTo({ top: 0, behavior: 'instant' });
+  document.querySelectorAll('[data-in]').forEach(e => { e.hidden = !e.dataset.in.split(' ').includes(view); });
+  q.value = '';
+  if (box && sec.dataset.group) group = sec.dataset.group;
+  fillJump(view, box ? id : '');
+  filter();
+  setBar();
+  if (box) sec.scrollIntoView({ behavior: 'instant' }); else scrollTo({ top: 0, behavior: 'instant' });
 }
+const setBar = () => document.documentElement.style.setProperty('--barh', $('.bar').offsetHeight + 'px');
+addEventListener('resize', setBar);
 addEventListener('hashchange', route);
+q.addEventListener('input', () => { filter(); scrollTo({ top: 0, behavior: 'instant' }); });
+jump.addEventListener('change', () => {
+  if (!jump.value) return;
+  if (location.hash === '#' + jump.value) route(); else location.hash = jump.value;
+});
 route();
 
 document.addEventListener('click', e => {
@@ -765,12 +1743,19 @@ document.addEventListener('click', e => {
   if (t) {
     const on = document.body.classList.toggle(t.dataset.toggle);
     t.setAttribute('aria-pressed', on);
-    document.querySelectorAll('.cell.open').forEach(c => c.classList.remove('open'));
+    document.querySelectorAll('.open').forEach(c => c.classList.remove('open'));
+    return;
+  }
+  const g = e.target.closest('button[data-group]');
+  if (g) {
+    group = g.dataset.group; q.value = '';
+    fillJump('sents'); filter();
+    scrollTo({ top: 0, behavior: 'instant' });
     return;
   }
   const s = e.target.closest('[data-say]');
   if (s) {
-    if (s.classList.contains('cell')) s.classList.toggle('open');
+    if (s.matches('.cell, .w, .s')) s.classList.toggle('open');
     say(s.dataset.say);
   }
 });
